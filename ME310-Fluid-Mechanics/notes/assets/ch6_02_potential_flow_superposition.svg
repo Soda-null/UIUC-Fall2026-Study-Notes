@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="480" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">势流 (Potential Flow)：正交流网 (∇²φ = ∇²ψ = 0) 与 线性叠加造流场</text>
+
+  <!-- Left Panel: Orthogonal Flow Net (Corner Flow Example) -->
+  <rect x="28" y="54" width="320" height="402" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="46" y="80" font-size="14" font-weight="700" fill="#1d5fa7">1. 正交流网：流线 ⊥ 等势线</text>
+  <text x="46" y="100" font-size="11.5" fill="#475569">课件 90° 拐角流：ψ = 2r²sin(2θ), φ = 2r²cos(2θ)</text>
+
+  <!-- 90-degree wall -->
+  <line x1="72" y1="122" x2="72" y2="296" stroke="#334155" stroke-width="3.5"/>
+  <line x1="72" y1="296" x2="314" y2="296" stroke="#334155" stroke-width="3.5"/>
+  <!-- Hatching on walls -->
+  <line x1="62" y1="138" x2="72" y2="128" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="62" y1="168" x2="72" y2="158" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="62" y1="198" x2="72" y2="188" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="62" y1="228" x2="72" y2="218" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="62" y1="258" x2="72" y2="248" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="62" y1="288" x2="72" y2="278" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="90" y1="306" x2="100" y2="296" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="135" y1="306" x2="145" y2="296" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="180" y1="306" x2="190" y2="296" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="225" y1="306" x2="235" y2="296" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="270" y1="306" x2="280" y2="296" stroke="#64748b" stroke-width="1.2"/>
+
+  <!-- Streamlines (solid blue hyperbolas xy = const) -->
+  <path d="M 86 126 Q 94 274 304 282" fill="none" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <path d="M 118 126 Q 130 242 304 252" fill="none" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <path d="M 164 126 Q 178 206 304 214" fill="none" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+
+  <!-- Equipotential lines (dashed green hyperbolas x^2 - y^2 = const) -->
+  <path d="M 72 296 L 234 134" fill="none" stroke="#1a7f37" stroke-width="1.7" stroke-dasharray="5,4"/>
+  <path d="M 72 224 Q 112 204 156 126" fill="none" stroke="#1a7f37" stroke-width="1.7" stroke-dasharray="5,4"/>
+  <path d="M 148 296 Q 178 250 286 178" fill="none" stroke="#1a7f37" stroke-width="1.7" stroke-dasharray="5,4"/>
+  <path d="M 224 296 Q 246 266 304 242" fill="none" stroke="#1a7f37" stroke-width="1.7" stroke-dasharray="5,4"/>
+
+  <!-- 90-degree symbol -->
+  <rect x="148" y="210" width="9" height="9" fill="none" stroke="#c62828" stroke-width="1.5" transform="rotate(-45 152 214)"/>
+  <text x="172" y="216" font-size="11.5" font-weight="700" fill="#c62828">90° 正交</text>
+
+  <!-- Legend for Left Panel -->
+  <line x1="48" y1="334" x2="78" y2="334" stroke="#1d5fa7" stroke-width="2.4"/>
+  <text x="86" y="338" font-size="12" fill="#1d5fa7" font-weight="600">流线 ψ = const (Streamlines)</text>
+  <line x1="48" y1="358" x2="78" y2="358" stroke="#1a7f37" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="86" y="362" font-size="12" fill="#1a7f37" font-weight="600">等势线 φ = const (Equipotential)</text>
+
+  <rect x="44" y="378" width="288" height="64" rx="7" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.2"/>
+  <text x="188" y="399" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">为什么势流能“拼积木”叠加？</text>
+  <text x="188" y="418" font-size="11.5" fill="#1e293b" text-anchor="middle">因为 Laplace 方程 ∇²φ = 0 是线性 PDE！</text>
+  <text x="188" y="434" font-size="11.5" fill="#1e293b" text-anchor="middle">φ₁, φ₂ 是解 ⇒ φ₃ = φ₁ + φ₂ 也是解！</text>
+
+  <!-- Right Panel: 4 Classic Superpositions (2x2 Grid) -->
+  <rect x="366" y="54" width="526" height="402" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="384" y="80" font-size="14" font-weight="700" fill="#1a7f37">2. 乐高拼积木：4 种必考势流叠加 (Superposition of Basic Flows)</text>
+
+  <!-- Card A: Source + Sink -> Dipole -->
+  <rect x="382" y="96" width="240" height="168" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="502" y="116" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">① 源 + 汇 (间距→0) = 偶极子 (Dipole)</text>
+  <!-- Dipole loops -->
+  <circle cx="502" cy="156" r="24" fill="none" stroke="#1d5fa7" stroke-width="1.8"/>
+  <circle cx="502" cy="166" r="14" fill="none" stroke="#1d5fa7" stroke-width="1.6"/>
+  <circle cx="502" cy="204" r="24" fill="none" stroke="#1d5fa7" stroke-width="1.8"/>
+  <circle cx="502" cy="194" r="14" fill="none" stroke="#1d5fa7" stroke-width="1.6"/>
+  <circle cx="502" cy="180" r="4" fill="#c62828"/>
+  <!-- Arrows on loops -->
+  <path d="M 498 132 L 506 132" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <path d="M 498 228 L 506 228" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <text x="502" y="252" font-size="11" fill="#64748b" text-anchor="middle">源吐水、汇吸水，无限靠近成“8”字</text>
+
+  <!-- Card B: Uniform + Source -> Half Body -->
+  <rect x="636" y="96" width="240" height="168" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="756" y="116" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">② 均匀流 + 源 = 半体 (Half Body)</text>
+  <!-- Half body shaded -->
+  <path d="M 862 152 Q 748 152 748 182 Q 748 212 862 212 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <!-- Incoming streamlines -->
+  <path d="M 652 154 Q 722 154 745 142 Q 775 134 862 136" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 652 182 L 742 182" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 652 210 Q 722 210 745 222 Q 775 230 862 228" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <!-- Stagnation point & Source -->
+  <circle cx="748" cy="182" r="4" fill="#c62828"/>
+  <circle cx="786" cy="182" r="4" fill="#1a7f37"/>
+  <text x="734" y="172" font-size="10.5" font-weight="700" fill="#c62828" text-anchor="end">驻点</text>
+  <text x="794" y="186" font-size="10.5" font-weight="700" fill="#1a7f37">源 (+q)</text>
+  <text x="756" y="252" font-size="11" fill="#64748b" text-anchor="middle">前端有 1 个驻点，尾部敞开无限延伸</text>
+
+  <!-- Card C: Uniform + Source + Sink -> Rankine Oval / Ellipse -->
+  <rect x="382" y="276" width="240" height="168" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="502" y="296" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">③ 均匀流 + 源 + 汇 = 椭圆体 (Ellipse)</text>
+  <!-- Oval body -->
+  <ellipse cx="502" cy="362" rx="54" ry="24" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <!-- Streamlines -->
+  <path d="M 396 336 Q 450 334 502 324 Q 554 334 608 336" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 396 362 L 444 362" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 556 362 L 608 362" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 396 388 Q 450 390 502 400 Q 554 390 608 388" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <!-- Source, Sink, Stagnation points -->
+  <circle cx="448" cy="362" r="3.8" fill="#c62828"/>
+  <circle cx="556" cy="362" r="3.8" fill="#c62828"/>
+  <circle cx="476" cy="362" r="3.5" fill="#1a7f37"/>
+  <circle cx="528" cy="362" r="3.5" fill="#1d5fa7"/>
+  <text x="476" y="352" font-size="10" font-weight="700" fill="#1a7f37" text-anchor="middle">源</text>
+  <text x="528" y="352" font-size="10" font-weight="700" fill="#1d5fa7" text-anchor="middle">汇</text>
+  <text x="502" y="432" font-size="11" fill="#64748b" text-anchor="middle">前后对称，各有 1 个驻点 (共 2 个)</text>
+
+  <!-- Card D: Uniform + Dipole -> Flow Past Cylinder -->
+  <rect x="636" y="276" width="240" height="168" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="756" y="296" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">④ 均匀流 + 偶极子 = 圆柱绕流 (必考!)</text>
+  <!-- Cylinder -->
+  <circle cx="756" cy="362" r="28" fill="#e2e8f0" stroke="#334155" stroke-width="2.2"/>
+  <!-- Streamlines -->
+  <path d="M 652 332 Q 706 330 756 318 Q 806 330 862 332" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 652 362 L 724 362" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 784 362 L 862 362" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <path d="M 652 392 Q 706 394 756 406 Q 806 394 862 392" fill="none" stroke="#1d5fa7" stroke-width="1.7" marker-end="url(#ar-b)"/>
+  <!-- Stagnation points -->
+  <circle cx="728" cy="362" r="4" fill="#c62828"/>
+  <circle cx="784" cy="362" r="4" fill="#c62828"/>
+  <text x="756" y="366" font-size="10.5" font-weight="700" fill="#334155" text-anchor="middle">偶极子</text>
+  <text x="756" y="432" font-size="11" fill="#c62828" font-weight="600" text-anchor="middle">前后对称 ⇒ 无粘理想阻力 D = 0！</text>
+</svg>

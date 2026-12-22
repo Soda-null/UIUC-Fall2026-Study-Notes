@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <rect width="760" height="220" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font: 700 13px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1e3a8a; }
+    .lbl { font: 600 12px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1e293b; }
+    .sub { font: 500 11px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #475569; }
+    .red { font: 700 12px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #dc2626; }
+    .blue { font: 700 12px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1d4ed8; }
+  </style>
+
+  <!-- Fluid gap -->
+  <rect x="70" y="55" width="620" height="105" fill="#eff6ff"/>
+  <!-- Upper moving plate -->
+  <rect x="70" y="38" width="620" height="17" fill="#cbd5e1" stroke="#1e293b" stroke-width="2"/>
+  <line x1="330" y1="24" x2="430" y2="24" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+  <text x="380" y="17" text-anchor="middle" class="red">Upper Plate Moving at Constant Speed U</text>
+
+  <!-- Lower stationary plate -->
+  <rect x="70" y="160" width="620" height="18" fill="url(#hatch)" stroke="#1e293b" stroke-width="2"/>
+  <text x="380" y="196" text-anchor="middle" class="lbl">Stationary Lower Plate (y = 0, u = 0)</text>
+
+  <!-- Height h dimension -->
+  <line x1="95" y1="57" x2="95" y2="158" stroke="#334155" stroke-width="1.5" marker-start="url(#arr-dark)" marker-end="url(#arr-dark)"/>
+  <text x="103" y="112" class="lbl">h</text>
+
+  <!-- Coordinate system at y=0 -->
+  <line x1="145" y1="160" x2="145" y2="105" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <line x1="145" y1="160" x2="205" y2="160" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+  <text x="132" y="110" class="lbl">y</text>
+  <text x="209" y="155" class="lbl">x</text>
+
+  <!-- Profile 1: Favorable dp/dx < 0 (bulges right) -->
+  <line x1="290" y1="55" x2="290" y2="160" stroke="#94a3b8" stroke-dasharray="3,3" stroke-width="1.2"/>
+  <path d="M 290 160 Q 370 107 350 55" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="290" y1="82" x2="352" y2="82" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <line x1="290" y1="108" x2="345" y2="108" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <line x1="290" y1="134" x2="325" y2="134" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <text x="320" y="213" text-anchor="middle" fill="#15803d" font-family="Arial" font-size="11" font-weight="700">dp/dx &lt; 0 (Favorable)</text>
+
+  <!-- Profile 2: Zero dp/dx = 0 (linear Couette) -->
+  <line x1="445" y1="55" x2="445" y2="160" stroke="#94a3b8" stroke-dasharray="3,3" stroke-width="1.2"/>
+  <line x1="445" y1="160" x2="505" y2="55" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line x1="445" y1="82" x2="488" y2="82" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <line x1="445" y1="108" x2="473" y2="108" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <line x1="445" y1="134" x2="458" y2="134" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <text x="475" y="213" text-anchor="middle" class="blue">dp/dx = 0 (Couette)</text>
+
+  <!-- Profile 3: Critical / Adverse dp/dx > 0 (vertical slope at y=0 -> incipient backflow) -->
+  <line x1="590" y1="55" x2="590" y2="160" stroke="#94a3b8" stroke-dasharray="3,3" stroke-width="1.2"/>
+  <path d="M 590 160 Q 590 107 650 55" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="590" y1="78" x2="625" y2="78" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <line x1="590" y1="108" x2="605" y2="108" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <text x="625" y="213" text-anchor="middle" class="red">dp/dx &gt; 0 (τ_w|₀ = 0)</text>
+</svg>

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="600" fill="#1e293b">伯努利核心应用：皮托管测速 (Pitot Tube) &amp; 自由射流与缩脉 (Free Jet)</text>
+
+  <!-- Left Panel: Piezometric + Pitot Tube -->
+  <rect x="28" y="52" width="435" height="348" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="245" y="78" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">测压管 (静压) + 皮托管 (驻点压) = 测流速 V</text>
+
+  <!-- Pipe fluid background -->
+  <rect x="52" y="250" width="388" height="82" fill="#dbeafe" opacity="0.65"/>
+  <!-- Pipe walls -->
+  <line x1="52" y1="250" x2="188" y2="250" stroke="#334155" stroke-width="3"/>
+  <line x1="204" y1="250" x2="310" y2="250" stroke="#334155" stroke-width="3"/>
+  <line x1="326" y1="250" x2="440" y2="250" stroke="#334155" stroke-width="3"/>
+  <line x1="52" y1="332" x2="440" y2="332" stroke="#334155" stroke-width="3"/>
+
+  <!-- Incoming velocity profile -->
+  <line x1="60" y1="266" x2="96" y2="266" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="60" y1="291" x2="96" y2="291" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="60" y1="316" x2="96" y2="316" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <text x="78" y="242" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">来流 V</text>
+
+  <!-- Piezometric tube (x=188 to 204, water up to y=178) -->
+  <rect x="188" y="178" width="16" height="72" fill="#93c5fd" opacity="0.8"/>
+  <path d="M 188 250 L 188 152 M 204 152 L 204 250" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="188" y1="178" x2="204" y2="178" stroke="#1d5fa7" stroke-width="2"/>
+
+  <!-- Pitot tube (x=310 to 326, bent left at y=282..298, water up to y=114) -->
+  <path d="M 310 114 L 326 114 L 326 298 L 284 298 L 284 282 L 310 282 Z" fill="#fca5a5" opacity="0.65"/>
+  <path d="M 310 96 L 310 282 L 284 282 M 326 96 L 326 298 L 284 298" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="310" y1="114" x2="326" y2="114" stroke="#c62828" stroke-width="2"/>
+
+  <!-- Streamline from (1) to (2) -->
+  <line x1="196" y1="290" x2="274" y2="290" stroke="#1a7f37" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ar-g)"/>
+  <circle cx="196" cy="256" r="3.5" fill="#1d5fa7"/>
+  <circle cx="196" cy="290" r="3.5" fill="#1a7f37"/>
+  <circle cx="280" cy="290" r="4" fill="#c62828"/>
+  <text x="182" y="266" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="end">(3)</text>
+  <text x="182" y="295" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="end">(1)</text>
+  <text x="278" y="314" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">(2) 驻点 V₂=0</text>
+
+  <!-- Height comparison dashed lines -->
+  <line x1="204" y1="178" x2="386" y2="178" stroke="#1d5fa7" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="326" y1="114" x2="386" y2="114" stroke="#c62828" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- h1 brace -->
+  <line x1="168" y1="178" x2="168" y2="250" stroke="#1d5fa7" stroke-width="1.5" marker-start="url(#ar-b)" marker-end="url(#ar-b)"/>
+  <text x="160" y="218" font-size="12" font-weight="700" fill="#1d5fa7" text-anchor="end">h₁ (静压)</text>
+
+  <!-- Dynamic head H - h1 -->
+  <line x1="376" y1="118" x2="376" y2="174" stroke="#c62828" stroke-width="1.8" marker-start="url(#ar-r)" marker-end="url(#ar-r)"/>
+  <text x="384" y="142" font-size="12" font-weight="700" fill="#c62828">Δh = V²/2g</text>
+  <text x="384" y="159" font-size="11.5" fill="#7f1d1d">(动压高度)</text>
+
+  <!-- Labels for tubes -->
+  <text x="196" y="140" font-size="12" font-weight="700" fill="#1d5fa7" text-anchor="middle">测压管</text>
+  <text x="196" y="124" font-size="11" fill="#475569" text-anchor="middle">Piezometric</text>
+  <text x="318" y="92" font-size="12" font-weight="700" fill="#c62828" text-anchor="middle">皮托管 Pitot</text>
+
+  <!-- Bottom formula card Left -->
+  <rect x="46" y="346" width="398" height="44" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="245" y="365" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">V = √[ 2(p₂ - p₁) / ρ ] = √[ 2g(H - h₁) ]</text>
+  <text x="245" y="383" font-size="11.5" fill="#475569" text-anchor="middle">直管流线平直 ⇒ (1) 与 (3) 满足静水关系，(1)→(2) 沿流线用 Bernoulli</text>
+
+  <!-- Right Panel: Free Jet & Vena Contracta -->
+  <rect x="480" y="52" width="412" height="348" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="686" y="78" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">大水箱自由射流 (Free Jet) &amp; 缩脉 (Vena Contracta)</text>
+
+  <!-- Tank water -->
+  <rect x="515" y="124" width="165" height="162" fill="#dbeafe" opacity="0.75"/>
+  <!-- Tank walls -->
+  <path d="M 515 104 L 515 286 L 680 286 M 680 104 L 680 250" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Nozzle lip -->
+  <path d="M 680 250 Q 684 260 698 260 M 680 286 L 698 286" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Water surface -->
+  <line x1="515" y1="124" x2="680" y2="124" stroke="#1d5fa7" stroke-width="2.2"/>
+  <!-- Free surface triangle -->
+  <polygon points="550,124 543,113 557,113" fill="none" stroke="#1d5fa7" stroke-width="1.5"/>
+
+  <!-- Streamline from (0) to (2) -->
+  <path d="M 605 124 C 605 210, 635 273, 698 273 L 760 273" fill="none" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#ar-g)"/>
+  <circle cx="605" cy="124" r="4" fill="#1a7f37"/>
+  <circle cx="702" cy="273" r="4" fill="#c62828"/>
+  <text x="605" y="112" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">(0) V₀≈0, p₀=0</text>
+
+  <!-- Jet stream -->
+  <path d="M 698 260 L 775 260 L 775 286 L 698 286 Z" fill="#93c5fd" opacity="0.65"/>
+  <line x1="705" y1="266" x2="762" y2="266" stroke="#1d5fa7" stroke-width="1.5" marker-end="url(#ar-b)"/>
+  <line x1="705" y1="280" x2="762" y2="280" stroke="#1d5fa7" stroke-width="1.5" marker-end="url(#ar-b)"/>
+  <text x="782" y="270" font-size="12.5" font-weight="700" fill="#c62828">V₂ = √(2gh)</text>
+  <text x="782" y="287" font-size="11.5" fill="#475569">p₂ = p_atm = 0</text>
+  <text x="782" y="303" font-size="11" fill="#64748b">(流线平直 r→∞)</text>
+
+  <!-- Height h arrow -->
+  <line x1="500" y1="128" x2="500" y2="270" stroke="#334155" stroke-width="1.5" marker-start="url(#ar-s)" marker-end="url(#ar-s)"/>
+  <text x="492" y="204" font-size="13" font-weight="700" fill="#334155" text-anchor="end">h</text>
+  <text x="580" y="210" font-size="11.5" fill="#1d5fa7" text-anchor="middle">h ≫ d (大水箱)</text>
+
+  <!-- Vena Contracta Inset Box -->
+  <rect x="708" y="102" width="170" height="128" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="793" y="122" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">缩脉 Vena Contracta</text>
+  <!-- Sharp orifice walls -->
+  <rect x="752" y="132" width="8" height="22" fill="#475569"/>
+  <rect x="752" y="190" width="8" height="22" fill="#475569"/>
+  <!-- Contracting streamlines -->
+  <path d="M 720 154 Q 758 156 786 164 L 842 164" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <path d="M 720 190 Q 758 188 786 180 L 842 180" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="720" y1="172" x2="842" y2="172" stroke="#1d5fa7" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="738" y="176" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">d₀</text>
+  <text x="816" y="156" font-size="11" font-weight="700" fill="#c62828" text-anchor="middle">d₁ &lt; d₀</text>
+  <text x="793" y="222" font-size="11" fill="#475569" text-anchor="middle">收缩系数 C = A₁ / A₀</text>
+
+  <!-- Bottom note Right -->
+  <rect x="498" y="324" width="376" height="66" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="686" y="344" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">自由射流 2 个必考直觉</text>
+  <text x="512" y="364" font-size="11.5" fill="#475569">1. 为什么出口中心 p₂ = 0？跨流线平直 + h≫d ⇒ 与外部大气压相等。</text>
+  <text x="512" y="381" font-size="11.5" fill="#475569">2. 射流再自由下落 H：直接从液面到落点用 Bernoulli，V = √[2g(h+H)]。</text>
+</svg>

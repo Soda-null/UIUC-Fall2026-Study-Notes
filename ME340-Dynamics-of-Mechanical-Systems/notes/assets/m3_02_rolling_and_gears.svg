@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="34" y="32" font-size="16.5" font-weight="700" fill="#1e293b">无滑移滚动 (Rolling Without Slipping) 与齿轮跨轴折算 (Gear Trains)</text>
+  <text x="34" y="51" font-size="12" fill="#64748b">Eliminating Friction / Contact Force F_c + Energy Check for Reflected Inertia + HW10 Q4 Deadlock</text>
+
+  <!-- PANEL 1: Rolling Without Slipping -->
+  <rect x="28" y="68" width="286" height="332" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="171" y="92" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">① 无滑移滚动 (斜面/水平面)</text>
+
+  <!-- Ground & Disc -->
+  <line x1="56" y1="226" x2="286" y2="226" stroke="#334155" stroke-width="2.6"/>
+  <circle cx="171" cy="176" r="50" fill="#dbeafe" stroke="#1d5fa7" stroke-width="2.4"/>
+  <circle cx="171" cy="176" r="3.5" fill="#1e293b"/>
+  <!-- x arrow -->
+  <line x1="171" y1="176" x2="254" y2="176" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#arrow-blue)"/>
+  <text x="236" y="168" font-size="11.5" font-weight="700" fill="#1d5fa7">F, x = Rθ</text>
+  <!-- theta arrow CW -->
+  <path d="M 155 144 A 34 34 0 0 1 196 155" fill="none" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="175" y="138" font-size="11.5" font-weight="700" fill="#1a7f37">θ</text>
+  <!-- Friction f at contact point -->
+  <circle cx="171" cy="226" r="4" fill="#c62828"/>
+  <line x1="171" y1="226" x2="112" y2="226" stroke="#c62828" stroke-width="2.2" marker-end="url(#arrow-red)"/>
+  <text x="132" y="244" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">静摩擦 f (未知内力!)</text>
+  <text x="220" y="244" font-size="10.5" fill="#64748b" text-anchor="middle">瞬心 IC</text>
+
+  <!-- Equations Box -->
+  <rect x="44" y="256" width="254" height="130" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="56" y="276" font-size="11.5" font-weight="700" fill="#1e293b">消去静摩擦力 f（2 行合并）：</text>
+  <text x="56" y="296" font-size="11.5" fill="#334155">• 平动：mẍ = F − f</text>
+  <text x="56" y="315" font-size="11.5" fill="#334155">• 转动：I_G θ̈ = f·R  ⇒  f = (I_G/R²)ẍ</text>
+  <text x="56" y="336" font-size="12" font-weight="700" fill="#1d5fa7">⇒ (m + I_G/R²) ẍ = F  (必背!)</text>
+  <text x="56" y="357" font-size="11" fill="#166534">实心圆柱：m_eff = (3/2)m</text>
+  <text x="56" y="375" font-size="11" fill="#166534">实心球体：m_eff = (7/5)m</text>
+
+  <!-- PANEL 2: Meshing Gears & Reflection -->
+  <rect x="326" y="68" width="306" height="332" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="479" y="92" font-size="13.5" font-weight="700" fill="#166534" text-anchor="middle">② 外啮合齿轮约束 &amp; 跨轴折算公式</text>
+
+  <!-- Gear 1 (small) and Gear 2 (big) -->
+  <circle cx="422" cy="174" r="34" fill="#dcfce7" stroke="#166534" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <circle cx="422" cy="174" r="28" fill="#dcfce7" stroke="#166534" stroke-width="1.6"/>
+  <text x="422" y="178" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">J₁, R₁</text>
+  <path d="M 402 150 A 26 26 0 0 1 438 148" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="418" y="135" font-size="11" font-weight="700" fill="#1d5fa7">θ₁ (CW)</text>
+
+  <circle cx="514" cy="174" r="56" fill="#eff6ff" stroke="#1d5fa7" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <circle cx="514" cy="174" r="50" fill="#eff6ff" stroke="#1d5fa7" stroke-width="1.6"/>
+  <text x="514" y="178" font-size="12" font-weight="700" fill="#1d5fa7" text-anchor="middle">J₂, R₂</text>
+  <path d="M 492 130 A 44 44 0 0 0 536 130" fill="none" stroke="#c62828" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <text x="520" y="114" font-size="11" font-weight="700" fill="#c62828">θ₂ (反向!)</text>
+
+  <!-- Contact point Fc -->
+  <circle cx="457" cy="174" r="4.5" fill="#c62828"/>
+  <text x="457" y="246" font-size="11" font-weight="700" fill="#c62828" text-anchor="middle">接触点线速度相等：R₁θ₁ = −R₂θ₂（同转向定义）</text>
+
+  <!-- Reflection formulas -->
+  <rect x="342" y="256" width="274" height="130" rx="7" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="354" y="276" font-size="11.5" font-weight="700" fill="#166534">从轴 2 折算到轴 1（按能量法绝不写反！）：</text>
+  <text x="354" y="297" font-size="11.5" fill="#1e293b">因为 θ₂ = −(R₁/R₂)θ₁，代入 ½J₂θ̇₂² 得：</text>
+  <text x="354" y="319" font-size="12" font-weight="700" fill="#1d5fa7">J_eq = J₁ + J₂ (R₁ / R₂)²</text>
+  <text x="354" y="339" font-size="12" font-weight="700" fill="#1d5fa7">b_eq = b₁ + b₂ (R₁ / R₂)²</text>
+  <text x="354" y="359" font-size="12" font-weight="700" fill="#1d5fa7">k_eq = k₁ + k₂ (R₁ / R₂)²</text>
+  <text x="354" y="378" font-size="11" fill="#b45309">力矩折算只乘一次方：τ_ref = ∓τ₂ (R₁ / R₂)</text>
+
+  <!-- PANEL 3: HW10 Q4 Smithsonian 3-Gear Deadlock -->
+  <rect x="644" y="68" width="248" height="332" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="768" y="92" font-size="13.5" font-weight="700" fill="#991b1b" text-anchor="middle">③ HW10 Q4：三齿轮闭环死锁</text>
+
+  <!-- 3 mutually meshing gears triangle -->
+  <circle cx="768" cy="146" r="30" fill="#ffffff" stroke="#c62828" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="768" y="150" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">Gear 1</text>
+
+  <circle cx="736" cy="201" r="30" fill="#ffffff" stroke="#c62828" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="736" y="205" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">Gear 2</text>
+
+  <circle cx="800" cy="201" r="30" fill="#ffffff" stroke="#c62828" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="800" y="205" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">Gear 3</text>
+
+  <!-- Proof Box -->
+  <rect x="660" y="256" width="216" height="130" rx="7" fill="#ffffff" stroke="#fecaca" stroke-width="1.2"/>
+  <text x="768" y="277" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">3 行数学秒杀证明 (锁定不动!)</text>
+  <text x="672" y="298" font-size="11.5" fill="#1e293b">1) R₁θ₁ = −R₂θ₂</text>
+  <text x="672" y="317" font-size="11.5" fill="#1e293b">2) R₂θ₂ = −R₃θ₃</text>
+  <text x="672" y="336" font-size="11.5" fill="#1e293b">3) R₃θ₃ = −R₁θ₁</text>
+  <text x="672" y="357" font-size="11.5" font-weight="700" fill="#c62828">连等 ⇒ R₁θ₁ = −R₁θ₁</text>
+  <text x="672" y="376" font-size="11.5" font-weight="700" fill="#991b1b">⇒ θ₁ = θ₂ = θ₃ = 0 (卡死!)</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="390" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="34" y="32" font-size="16.5" font-weight="700" fill="#1e293b">HW10 两大综合大题结构图：Q5 落体测惯量实验 &amp; Q6 四齿轮柔性轴系统</text>
+  <text x="34" y="51" font-size="12" fill="#64748b">Eliminating Unknown Bearing Friction M (Q5) &amp; Two-DOF 4-Gear Flexible Shaft System (Q6)</text>
+
+  <!-- LEFT: HW10 Q5 -->
+  <rect x="28" y="68" width="424" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="240" y="92" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">HW10 Q5：用两次落体实验消去未知摩擦转矩 M</text>
+
+  <!-- Sketch of disc + rope + hanging mass -->
+  <rect x="52" y="138" width="120" height="14" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+  <circle cx="112" cy="126" r="24" fill="#dbeafe" stroke="#1d5fa7" stroke-width="2"/>
+  <text x="112" y="130" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">I, R</text>
+  <!-- Rope -->
+  <line x1="136" y1="126" x2="188" y2="126" stroke="#334155" stroke-width="1.8"/>
+  <line x1="188" y1="126" x2="188" y2="210" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="188" cy="126" r="5" fill="#94a3b8"/>
+  <!-- Hanging mass -->
+  <rect x="172" y="210" width="32" height="28" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="188" y="229" font-size="12" font-weight="700" fill="#92400e" text-anchor="middle">m</text>
+  <!-- Ground & height h -->
+  <line x1="152" y1="278" x2="226" y2="278" stroke="#334155" stroke-width="2"/>
+  <line x1="214" y1="238" x2="214" y2="275" stroke="#c62828" stroke-width="1.5" marker-start="url(#arrow-red)" marker-end="url(#arrow-red)"/>
+  <text x="226" y="261" font-size="11.5" font-weight="700" fill="#c62828">h</text>
+
+  <!-- 4-step box on right inside left panel -->
+  <rect x="242" y="106" width="196" height="180" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="252" y="126" font-size="11.5" font-weight="700" fill="#1e293b">4 条基本方程：</text>
+  <text x="252" y="147" font-size="11.5" fill="#1d5fa7">① 圆盘：TR − M = Iβ</text>
+  <text x="252" y="167" font-size="11.5" fill="#1d5fa7">② 重物：mg − T = ma</text>
+  <text x="252" y="187" font-size="11.5" fill="#166534">③ 绳约束：a = βR</text>
+  <text x="252" y="207" font-size="11.5" fill="#166534">④ 运动学：h = ½at² ⇒ a=2h/t²</text>
+  <line x1="252" y1="220" x2="428" y2="220" stroke="#e2e8f0"/>
+  <text x="252" y="238" font-size="11" font-weight="700" fill="#c62828">孤立恒定摩擦转矩 M：</text>
+  <text x="252" y="257" font-size="11.5" fill="#1e293b">M = mRg − 2hmR/t² − 2hI/(Rt²)</text>
+  <text x="252" y="276" font-size="10.5" fill="#475569">把 (m₁,t₁) 与 (m₂,t₂) 相减消 M！</text>
+
+  <text x="240" y="324" font-size="11.5" font-weight="700" fill="#166534" text-anchor="middle">核心策略：遇到恒定未知摩擦 M → 先把 M 孤立到一边，</text>
+  <text x="240" y="344" font-size="11.5" font-weight="700" fill="#166534" text-anchor="middle">再令 M(m₁,t₁) = M(m₂,t₂) 一秒消元解出 I！</text>
+
+  <!-- RIGHT: HW10 Q6 -->
+  <rect x="468" y="68" width="424" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="680" y="92" font-size="13.5" font-weight="700" fill="#166534" text-anchor="middle">HW10 Q6：四齿轮 + 柔性轴 k（只有 2 个独立自由度！）</text>
+
+  <!-- Schematic of 4 gears -->
+  <!-- Pair 1-2 -->
+  <rect x="488" y="114" width="144" height="84" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="560" y="132" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">左边刚性啮合对 (自由度 θ₁)</text>
+  <circle cx="526" cy="166" r="18" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.8"/>
+  <text x="526" y="170" font-size="10.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">G1 (τ)</text>
+  <circle cx="574" cy="166" r="24" fill="#bfdbfe" stroke="#1d5fa7" stroke-width="1.8"/>
+  <text x="574" y="170" font-size="10.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">G2</text>
+
+  <!-- Flexible shaft k in middle -->
+  <line x1="632" y1="166" x2="728" y2="166" stroke="#b45309" stroke-width="3" stroke-dasharray="6,3"/>
+  <rect x="646" y="136" width="68" height="22" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="680" y="151" font-size="11" font-weight="700" fill="#92400e" text-anchor="middle">柔性轴 k</text>
+  <text x="680" y="184" font-size="10.5" fill="#92400e" text-anchor="middle">扭角: θ₃ − θ₂</text>
+
+  <!-- Pair 3-4 -->
+  <rect x="728" y="114" width="144" height="84" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2"/>
+  <text x="800" y="132" font-size="11.5" font-weight="700" fill="#166534" text-anchor="middle">右边刚性啮合对 (自由度 θ₃)</text>
+  <circle cx="766" cy="166" r="20" fill="#dcfce7" stroke="#166534" stroke-width="1.8"/>
+  <text x="766" y="170" font-size="10.5" font-weight="700" fill="#166534" text-anchor="middle">G3 (b₁)</text>
+  <circle cx="818" cy="166" r="24" fill="#bbf7d0" stroke="#166534" stroke-width="1.8"/>
+  <text x="818" y="170" font-size="10.5" font-weight="700" fill="#166534" text-anchor="middle">G4 (b₂)</text>
+
+  <!-- Equations Box -->
+  <rect x="488" y="212" width="384" height="142" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="502" y="232" font-size="11.5" font-weight="700" fill="#1e293b">两处无滑移约束把 4 个转角砍成 2 个独立坐标 (θ₁, θ₃)：</text>
+  <text x="502" y="252" font-size="11.5" fill="#1d5fa7">• 约束：θ₂ = −(R₁/R₂)θ₁，  θ₄ = −(R₃/R₄)θ₃</text>
+  <text x="502" y="274" font-size="11.5" font-weight="600" fill="#1e293b">• 左对折算到 θ₁：(J₁ + J₂(R₁/R₂)²)θ̈₁ + k(R₁/R₂)²θ₁ + k(R₁/R₂)θ₃ = τ</text>
+  <text x="502" y="295" font-size="11.5" font-weight="600" fill="#1e293b">• 右对折算到 θ₃：(J₃ + J₄(R₃/R₄)²)θ̈₃ + (b₁+b₂(R₃/R₄)²)θ̇₃</text>
+  <text x="614" y="313" font-size="11.5" font-weight="600" fill="#1e293b">+ k(θ₃ + (R₁/R₂)θ₁) = 0</text>
+  <text x="502" y="338" font-size="11" font-weight="700" fill="#c62828">⚠️ 注意：因为 θ₂ = −(R₁/R₂)θ₁ 带负号，扭转角 θ₃ − θ₂ 变成了 θ₃ + (R₁/R₂)θ₁！</text>
+</svg>

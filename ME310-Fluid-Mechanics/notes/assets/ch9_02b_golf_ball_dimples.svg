@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="g-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="g-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="g-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="38" y="34" font-size="17" font-weight="600" fill="#1e293b">同样飞行速度 (Re ≈ 10⁵)：光滑球 vs 高尔夫球（凹坑如何提前触发湍流）</text>
+
+  <!-- ==================== TOP: SMOOTH BALL ==================== -->
+  <rect x="35" y="52" width="850" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="55" y="76" font-size="14" font-weight="700" fill="#c62828">① 光滑球 (Smooth Ball)：来不及转捩 → 裹着蓝色层流边界层 → 早早分离 → 宽尾流、阻力大</text>
+
+  <!-- Wide low-pressure wake -->
+  <path d="M 275 94 L 680 86 L 680 202 L 275 194 Z" fill="#fee2e2" opacity="0.75"/>
+
+  <!-- Incoming wind arrows -->
+  <line x1="75" y1="122" x2="145" y2="122" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <line x1="75" y1="144" x2="145" y2="144" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <line x1="75" y1="166" x2="145" y2="166" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <text x="108" y="112" font-size="12.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Smooth ball -->
+  <circle cx="275" cy="144" r="44" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="275" y="149" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">光滑球</text>
+
+  <!-- Blue laminar boundary layer hugging front half only -->
+  <path d="M 231 144 A 47 47 0 0 1 275 97" fill="none" stroke="#1d5fa7" stroke-width="6" opacity="0.75"/>
+  <path d="M 231 144 A 47 47 0 0 0 275 191" fill="none" stroke="#1d5fa7" stroke-width="6" opacity="0.75"/>
+
+  <!-- Separated streamlines -->
+  <path d="M 165 122 L 210 122 Q 238 92 275 92 L 675 86" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <path d="M 165 166 L 210 166 Q 238 196 275 196 L 675 202" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+
+  <!-- Separation point -->
+  <circle cx="275" cy="100" r="5" fill="#c62828"/>
+  <text x="295" y="102" font-size="12" font-weight="700" fill="#c62828">~80° 提早分离！</text>
+  <text x="202" y="102" font-size="11.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">层流边界层</text>
+
+  <!-- Big swirls inside wide wake -->
+  <path d="M 380 124 A 16 14 0 1 1 360 124" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#g-r)"/>
+  <path d="M 380 164 A 16 14 0 1 0 360 164" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#g-r)"/>
+  <text x="530" y="140" font-size="13.5" font-weight="700" fill="#c62828" text-anchor="middle">超宽低压大吸盘 (Wide Wake)</text>
+  <text x="530" y="160" font-size="12" fill="#c62828" text-anchor="middle">压差阻力极大 → 飞不远</text>
+
+  <!-- Right badge -->
+  <rect x="705" y="108" width="160" height="66" rx="8" fill="#fee2e2" stroke="#c62828" stroke-width="1.3"/>
+  <text x="785" y="135" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">C_D ≈ 0.50</text>
+  <text x="785" y="157" font-size="11.5" fill="#991b1b" text-anchor="middle">阻力大（未进阻力危机）</text>
+
+  <!-- ==================== BOTTOM: GOLF BALL ==================== -->
+  <rect x="35" y="232" width="850" height="168" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="55" y="256" font-size="14" font-weight="700" fill="#166534">② 高尔夫球 (Dimpled Golf Ball)：凹坑提前绊乱成红色湍流边界层 → 贴壁爬更远 → 窄尾流、阻力骤降！</text>
+
+  <!-- Narrow wake -->
+  <path d="M 308 298 L 680 294 L 680 356 L 308 352 Z" fill="#dcfce7" opacity="0.85"/>
+
+  <!-- Incoming wind arrows -->
+  <line x1="75" y1="303" x2="145" y2="303" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <line x1="75" y1="325" x2="145" y2="325" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <line x1="75" y1="347" x2="145" y2="347" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <text x="108" y="293" font-size="12.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">同样来流 U</text>
+
+  <!-- Golf ball with dimples (dashed bumpy rim + small circles inside) -->
+  <circle cx="275" cy="325" r="44" fill="#ffffff" stroke="#1e293b" stroke-width="2.4" stroke-dasharray="4,3"/>
+  <circle cx="255" cy="306" r="3" fill="#cbd5e1"/>
+  <circle cx="275" cy="298" r="3" fill="#cbd5e1"/>
+  <circle cx="295" cy="306" r="3" fill="#cbd5e1"/>
+  <circle cx="250" cy="325" r="3" fill="#cbd5e1"/>
+  <circle cx="300" cy="325" r="3" fill="#cbd5e1"/>
+  <circle cx="255" cy="344" r="3" fill="#cbd5e1"/>
+  <circle cx="275" cy="352" r="3" fill="#cbd5e1"/>
+  <circle cx="295" cy="344" r="3" fill="#cbd5e1"/>
+  <text x="275" y="330" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">高尔夫球</text>
+
+  <!-- Short blue laminar near stagnation, then RED turbulent hugging far back (~120 deg)! -->
+  <path d="M 231 325 A 47 47 0 0 1 245 289" fill="none" stroke="#1d5fa7" stroke-width="6" opacity="0.8"/>
+  <path d="M 245 289 A 47 47 0 0 1 312 297" fill="none" stroke="#c62828" stroke-width="6.5" opacity="0.85"/>
+  <path d="M 231 325 A 47 47 0 0 0 245 361" fill="none" stroke="#1d5fa7" stroke-width="6" opacity="0.8"/>
+  <path d="M 245 361 A 47 47 0 0 0 312 353" fill="none" stroke="#c62828" stroke-width="6.5" opacity="0.85"/>
+
+  <!-- Streamlines staying attached longer -->
+  <path d="M 165 303 L 210 303 Q 240 272 282 276 Q 308 280 318 296 L 675 294" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+  <path d="M 165 347 L 210 347 Q 240 378 282 374 Q 308 370 318 354 L 675 356" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#g-b)"/>
+
+  <!-- Trip point & delayed separation dots -->
+  <circle cx="245" cy="289" r="4.5" fill="#1a7f37"/>
+  <text x="195" y="280" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">凹坑提前绊成湍流!</text>
+  <circle cx="312" cy="297" r="5" fill="#1a7f37"/>
+  <text x="385" y="284" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">~120° 延迟分离!</text>
+
+  <text x="530" y="322" font-size="13.5" font-weight="700" fill="#166534" text-anchor="middle">窄尾流 (Narrow Wake)</text>
+  <text x="530" y="342" font-size="12" fill="#166534" text-anchor="middle">低压吸盘大缩水 → 压差阻力暴跌！</text>
+
+  <!-- Right badge -->
+  <rect x="705" y="292" width="160" height="66" rx="8" fill="#dcfce7" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="785" y="319" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">C_D ≈ 0.25 (减半!)</text>
+  <text x="785" y="341" font-size="11.5" fill="#166534" text-anchor="middle">提前进入阻力危机，飞更远</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="310" fill="#ffffff"/>
+  <defs>
+    <marker id="v-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="v-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="38" y="34" font-size="17" font-weight="600" fill="#1e293b">翼尖涡 (Trailing Vortices) 形成机制 与 翼梢小翼 (Winglets)</text>
+
+  <!-- Left Panel: Front View of Wing showing High-to-Low wrap-around -->
+  <text x="45" y="68" font-size="14" font-weight="600" fill="#334155">1. 正视图：下翼面高压绕翼尖卷向上翼面低压</text>
+
+  <!-- Wing cross-section (front view) -->
+  <rect x="135" y="155" width="250" height="18" rx="9" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="260" y="128" font-size="14" font-weight="700" fill="#1d5fa7" text-anchor="middle">上翼面：低压区 (Low Pressure)</text>
+  <text x="260" y="206" font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">下翼面：高压区 (High Pressure)</text>
+
+  <!-- Left wingtip vortex curl (clockwise looking from front) -->
+  <path d="M 145 190 C 90 190, 82 128, 130 128 C 155 128, 155 152, 136 152" fill="none" stroke="#c62828" stroke-width="2.6" marker-end="url(#v-r)"/>
+  <!-- Right wingtip vortex curl (counterclockwise looking from front) -->
+  <path d="M 375 190 C 430 190, 438 128, 390 128 C 365 128, 365 152, 384 152" fill="none" stroke="#c62828" stroke-width="2.6" marker-end="url(#v-r)"/>
+
+  <text x="260" y="252" font-size="12.5" fill="#475569" text-anchor="middle">空气天然从高压流向低压 → 在有限翼展的两端卷起强涡</text>
+  <text x="260" y="274" font-size="12.5" font-weight="600" fill="#c62828" text-anchor="middle">往后拖出两条强翼尖涡，威力足以掀翻尾随的小飞机！</text>
+
+  <!-- Divider -->
+  <line x1="485" y1="55" x2="485" y2="285" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Right Panel: Winglets Solution -->
+  <text x="515" y="68" font-size="14" font-weight="600" fill="#1a7f37">2. 工程对策：加装翼梢小翼 (Winglets)</text>
+
+  <!-- Wing with upturned winglets -->
+  <path d="M 555 112 L 568 164 L 832 164 L 845 112" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 555 112 L 568 164 L 832 164 L 845 112" fill="none" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Highlight winglets in green -->
+  <line x1="555" y1="112" x2="568" y2="164" stroke="#1a7f37" stroke-width="5" stroke-linecap="round"/>
+  <line x1="845" y1="112" x2="832" y2="164" stroke="#1a7f37" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Blocked small arrow -->
+  <path d="M 548 188 Q 525 162 542 135" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="530" y="102" font-size="12.5" font-weight="700" fill="#1a7f37">翼梢小翼 (Winglet)</text>
+  <text x="855" y="102" font-size="12.5" font-weight="700" fill="#1a7f37" text-anchor="middle">Winglet</text>
+
+  <rect x="520" y="210" width="360" height="72" rx="8" fill="#ecfdf5" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="700" y="236" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">为什么现代客机机翼末端都往上翘？</text>
+  <text x="700" y="260" font-size="12" fill="#334155" text-anchor="middle">挡住下翼面高压空气绕流 → 削弱翼尖涡 → 降低阻力、更省油！</text>
+</svg>

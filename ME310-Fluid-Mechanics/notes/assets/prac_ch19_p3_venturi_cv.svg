@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" width="820" height="265">
+  <rect width="820" height="265" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1e3a8a; }
+    .lbl { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1e293b; }
+    .sub { font: 500 10.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #475569; }
+    .red { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #dc2626; }
+    .blue { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1d4ed8; }
+  </style>
+
+  <!-- Panel A: Horizontal Venturi -->
+  <rect x="8" y="10" width="265" height="245" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="20" y="30" class="title">(a) Horizontal Venturi Meter</text>
+  <!-- Venturi shape -->
+  <path d="M 28 98 L 88 98 C 115 98, 122 115, 145 115 L 170 115 C 195 115, 205 98, 232 98 L 258 98 L 258 162 L 232 162 C 205 162, 195 145, 170 145 L 145 145 C 122 145, 115 162, 88 162 L 28 162 Z" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <!-- Centerline -->
+  <line x1="20" y1="130" x2="262" y2="130" stroke="#64748b" stroke-dasharray="5,3" stroke-width="1.1"/>
+  <!-- Flow arrows -->
+  <line x1="36" y1="130" x2="72" y2="130" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <line x1="138" y1="130" x2="178" y2="130" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <!-- Sections 1 and 2 -->
+  <line x1="65" y1="90" x2="65" y2="170" stroke="#dc2626" stroke-dasharray="3,2" stroke-width="1.3"/>
+  <line x1="158" y1="106" x2="158" y2="154" stroke="#dc2626" stroke-dasharray="3,2" stroke-width="1.3"/>
+  <text x="65" y="83" text-anchor="middle" class="red">(1)</text>
+  <text x="158" y="99" text-anchor="middle" class="red">(2) Throat</text>
+  <text x="65" y="186" text-anchor="middle" class="lbl">D₁ = 0.20 m</text>
+  <text x="65" y="201" text-anchor="middle" class="sub">p₁ = 40 kPa</text>
+  <text x="172" y="186" text-anchor="middle" class="lbl">D₂ = 0.10 m</text>
+  <text x="172" y="201" text-anchor="middle" class="sub">p₂ = −27.5 kPa</text>
+  <text x="140" y="236" text-anchor="middle" class="sub">(All pressures gage; p_atm = 101.3 kPa)</text>
+
+  <!-- Panel B: 90-deg Horizontal Elbow -->
+  <rect x="283" y="10" width="262" height="245" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="295" y="30" class="title">(b) Horizontal 90° Elbow (Top View)</text>
+  <!-- Pipe elbow + nozzle -->
+  <path d="M 332 162 L 408 162 Q 418 162 418 152 L 418 118 L 430 82 L 452 82 L 464 118 L 464 164 Q 464 206 420 206 L 332 206 Z" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <!-- Flange at inlet -->
+  <rect x="326" y="155" width="7" height="58" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Dashed CV -->
+  <path d="M 332 150 L 408 150 L 408 77 L 474 77 L 474 216 L 332 216 Z" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="480" y="195" class="red">CV</text>
+  <!-- Inlet arrow V1 -->
+  <line x1="292" y1="184" x2="322" y2="184" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="288" y="168" class="blue">V₁=3</text>
+  <text x="288" y="180" class="sub">m/s</text>
+  <text x="302" y="226" class="sub">D₁=0.20 m, p₁=120 kPa</text>
+  <!-- Outlet arrow V2 -->
+  <line x1="441" y1="80" x2="441" y2="45" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="454" y="55" class="blue">V₂ (free jet)</text>
+  <text x="454" y="70" class="sub">D₂=0.10 m, p₂=0</text>
+  <!-- Axes x-y -->
+  <line x1="490" y1="142" x2="528" y2="142" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <line x1="490" y1="142" x2="490" y2="104" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <text x="531" y="146" class="lbl">x</text>
+  <text x="487" y="99" class="lbl">y</text>
+  <text x="486" y="242" text-anchor="middle" class="sub">(Horizontal x-y plane)</text>
+
+  <!-- Panel C: 2-Arm Sprinkler -->
+  <rect x="555" y="10" width="257" height="245" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="567" y="30" class="title">(c) 2-Arm Rotating Sprinkler</text>
+  <!-- Sprinkler arms -->
+  <rect x="615" y="132" width="136" height="12" rx="4" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Hub -->
+  <circle cx="683" cy="138" r="14" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="683" cy="138" r="3" fill="#1e293b"/>
+  <!-- Nozzles at ends -->
+  <!-- Right nozzle pointing DOWN (causes CCW rotation!) -->
+  <rect x="745" y="138" width="10" height="16" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="750" y1="156" x2="750" y2="195" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="758" y="182" class="blue">w</text>
+  <!-- Left nozzle pointing UP -->
+  <rect x="611" y="122" width="10" height="16" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="616" y1="120" x2="616" y2="81" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="598" y="96" class="blue">w</text>
+  <!-- Rotation arrow CCW -->
+  <path d="M 710 112 A 38 38 0 0 0 656 112" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="683" y="93" text-anchor="middle" class="red">ω (CCW)</text>
+  <!-- Radius R dimension -->
+  <line x1="683" y1="162" x2="748" y2="162" stroke="#334155" stroke-width="1.3" marker-start="url(#arr-dark)" marker-end="url(#arr-dark)"/>
+  <text x="715" y="176" text-anchor="middle" class="lbl">R = 0.25 m</text>
+  <text x="683" y="218" text-anchor="middle" class="sub">Total Q = 0.004 m³/s (inlet at center)</text>
+  <text x="683" y="234" text-anchor="middle" class="sub">Each nozzle A = 1.0×10⁻⁴ m²</text>
+</svg>

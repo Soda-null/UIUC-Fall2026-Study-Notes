@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <marker id="arrB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2563eb"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Pumped Pipe System -->
+  <rect x="14" y="14" width="496" height="212" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="262" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (a): Pumped Pipe System with Major &amp; Minor Losses</text>
+
+  <!-- Datum line -->
+  <line x1="28" y1="206" x2="494" y2="206" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="454" y="218" text-anchor="middle" font-size="10" fill="#64748b">Datum z = 0</text>
+
+  <!-- Open Tank -->
+  <rect x="44" y="140" width="76" height="65" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <polyline points="44,126 44,205 120,205 120,126" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <polygon points="78,140 73,132 83,132" fill="#2563eb"/>
+  <text x="82" y="120" text-anchor="middle" font-size="11" font-weight="600" fill="#1e40af">(1) z₁ = 2 m</text>
+  <text x="82" y="176" text-anchor="middle" font-size="10.5" fill="#334155">Open Tank</text>
+
+  <!-- Pipe from tank -> pump -> elbow 1 -> vertical -> elbow 2 -> horizontal -> valve -> elbow 3 -> free jet -->
+  <polyline points="120,180 265,180 265,78 430,78" fill="none" stroke="#1e293b" stroke-width="8" stroke-linejoin="round"/>
+  <polyline points="120,180 265,180 265,78 430,78" fill="none" stroke="#93c5fd" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Pump circle -->
+  <circle cx="182" cy="180" r="16" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>
+  <text x="182" y="184" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">P</text>
+  <text x="182" y="156" text-anchor="middle" font-size="10.5" font-weight="600" fill="#b45309">Pump (η=80%)</text>
+
+  <!-- Valve symbol -->
+  <polygon points="335,70 351,86 351,70 335,86" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="343" y="62" text-anchor="middle" font-size="10.5" font-weight="600" fill="#dc2626">Valve (K=1.8)</text>
+
+  <!-- Inlet & Elbows annotations -->
+  <text x="148" y="199" text-anchor="middle" font-size="9.5" fill="#475569">Inlet K=0.5</text>
+  <text x="312" y="185" font-size="10.5" fill="#334155">3 Elbows (K=0.9 ea.)</text>
+  <text x="343" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">D = 0.10 m, ℓ = 80 m</text>
+  <text x="343" y="130" text-anchor="middle" font-size="11" fill="#334155">V = 3.0 m/s, f_D = 0.020</text>
+
+  <!-- Free Jet at (2) -->
+  <line x1="434" y1="78" x2="482" y2="78" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="458" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">(2) Free Jet</text>
+  <text x="458" y="96" text-anchor="middle" font-size="10.5" fill="#1e40af">z₂ = 14 m, p₂ = 0</text>
+
+  <!-- Right panel: Rectangular Duct -->
+  <rect x="524" y="14" width="222" height="212" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="635" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (b): Rectangular Duct</text>
+
+  <rect x="565" y="72" width="140" height="72" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+  <text x="635" y="106" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0c4a6e">Air (full)</text>
+  <text x="635" y="124" text-anchor="middle" font-size="10.5" fill="#0369a1">V = 6.0 m/s</text>
+
+  <!-- Dimensions -->
+  <text x="635" y="64" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">b = 0.60 m</text>
+  <text x="546" y="112" text-anchor="middle" font-size="11" font-weight="600" fill="#334155" transform="rotate(-90 546 112)">a = 0.30 m</text>
+
+  <text x="635" y="170" text-anchor="middle" font-size="11" fill="#334155">L = 40 m, f_D = 0.018</text>
+  <text x="635" y="188" text-anchor="middle" font-size="10.5" fill="#475569">ρ = 1.2 kg/m³, ν = 1.5×10⁻⁵ m²/s</text>
+  <text x="635" y="206" text-anchor="middle" font-size="11" font-weight="600" fill="#059669">Find D_h, Re, and Δp</text>
+</svg>

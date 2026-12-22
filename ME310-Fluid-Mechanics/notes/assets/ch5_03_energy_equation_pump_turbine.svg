@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">能量方程 (广义 Bernoulli)：水泵增能 (+h_p)、摩擦损失 (-h_L) 与水轮机抽能 (-h_t)</text>
+
+  <!-- Top Diagram Area -->
+  <rect x="30" y="50" width="860" height="248" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+
+  <!-- Y-axis for Total Head H -->
+  <line x1="72" y1="278" x2="72" y2="68" stroke="#334155" stroke-width="1.8" marker-end="url(#ar-s)"/>
+  <text x="56" y="84" font-size="12.5" font-weight="700" fill="#334155" text-anchor="end">总水头</text>
+  <text x="56" y="100" font-size="12.5" font-weight="700" fill="#334155" text-anchor="end">H</text>
+
+  <!-- Pipe schematic at bottom of top area -->
+  <rect x="108" y="232" width="132" height="22" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <rect x="288" y="232" width="290" height="22" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <rect x="626" y="232" width="194" height="22" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+
+  <!-- Flow arrows inside pipe -->
+  <line x1="126" y1="243" x2="178" y2="243" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <line x1="400" y1="243" x2="462" y2="243" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <line x1="720" y1="243" x2="778" y2="243" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+
+  <!-- Section (1) & (2) markers -->
+  <line x1="118" y1="168" x2="118" y2="270" stroke="#1d5fa7" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="118" y="285" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">入口 (1)</text>
+
+  <line x1="808" y1="186" x2="808" y2="270" stroke="#1d5fa7" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="808" y="285" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">出口 (2)</text>
+
+  <!-- Pump symbol -->
+  <circle cx="264" cy="243" r="24" fill="#dcfce7" stroke="#1a7f37" stroke-width="2.4"/>
+  <text x="264" y="248" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">水泵</text>
+  <text x="264" y="285" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">Pump (充能)</text>
+
+  <!-- Turbine symbol -->
+  <circle cx="602" cy="243" r="24" fill="#fee2e2" stroke="#c62828" stroke-width="2.4"/>
+  <text x="602" y="248" font-size="12.5" font-weight="700" fill="#991b1b" text-anchor="middle">水轮机</text>
+  <text x="602" y="285" font-size="12" font-weight="700" fill="#c62828" text-anchor="middle">Turbine (抽能)</text>
+
+  <!-- Friction label along middle pipe -->
+  <text x="433" y="274" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle">管壁摩擦 + 弯头/阀门不可逆耗散</text>
+
+  <!-- Energy Grade Line (Total Head H) polyline -->
+  <!-- H1 = 172 -> pump jumps to 82 -> friction drops to 122 -> turbine drops to 188 -> outlet 194 -->
+  <polyline points="108,172 254,172 274,82 592,122 612,188 818,194" fill="none" stroke="#1d5fa7" stroke-width="3"/>
+
+  <!-- Horizontal dashed reference lines for jumps/drops -->
+  <line x1="274" y1="82" x2="592" y2="82" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="118" y1="172" x2="292" y2="172" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="592" y1="122" x2="660" y2="122" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="612" y1="188" x2="660" y2="188" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+
+  <!-- H1 label -->
+  <text x="172" y="160" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">H₁ = p₁/γ + V₁²/2g + z₁</text>
+
+  <!-- +h_p jump arrow (green) -->
+  <line x1="286" y1="170" x2="286" y2="87" stroke="#1a7f37" stroke-width="2.4" marker-end="url(#ar-g)"/>
+  <text x="296" y="130" font-size="13" font-weight="700" fill="#1a7f37">+ h_p</text>
+  <text x="296" y="147" font-size="11.5" fill="#1a7f37">水泵扬程增能</text>
+
+  <!-- -h_L drop arrow (red) -->
+  <line x1="538" y1="84" x2="538" y2="112" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <text x="458" y="75" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">摩擦水头损失 -h_L (永远 ≥ 0!)</text>
+
+  <!-- -h_t drop arrow (red) -->
+  <line x1="646" y1="124" x2="646" y2="183" stroke="#c62828" stroke-width="2.4" marker-end="url(#ar-r)"/>
+  <text x="656" y="148" font-size="13" font-weight="700" fill="#c62828">- h_t</text>
+  <text x="656" y="164" font-size="11.5" fill="#c62828">水轮机对外做功</text>
+
+  <!-- H2 label -->
+  <text x="772" y="216" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">H₂ = p₂/γ + V₂²/2g + z₂</text>
+
+  <!-- Bottom Left Card: Head Form Equation -->
+  <rect x="30" y="314" width="445" height="128" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="252" y="339" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">工程最常用：水头形式 (Head Form) — 左右位置铁律</text>
+  <rect x="46" y="350" width="413" height="36" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="252" y="373" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">(p₁/γ + α₁V₁²/2g + z₁) + h_p = (p₂/γ + α₂V₂²/2g + z₂) + h_t + h_L</text>
+  <text x="48" y="407" font-size="12" fill="#1a7f37" font-weight="600">• 左边加 +h_p = Ẇ_pump / (γQ)（给流体充能）</text>
+  <text x="48" y="427" font-size="12" fill="#c62828" font-weight="600">• 右边加 +h_t + h_L（被抽走的功 + 摩擦耗散掉的损失）</text>
+
+  <!-- Bottom Right Card: First & Second Law meaning -->
+  <rect x="495" y="314" width="395" height="128" rx="10" fill="#fff5f5" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="692" y="339" font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">热力学第一 &amp; 第二定律的物理意义</text>
+  <text x="513" y="366" font-size="12.5" fill="#1e293b" font-weight="600">• 能量损失定义：losses = (φ₂ - φ₁ - q_net) = g · h_L</text>
+  <text x="513" y="391" font-size="12.5" fill="#c62828" font-weight="600">• 热力学第二定律：实际流动不可逆 → h_L 永远 ≥ 0！</text>
+  <text x="526" y="410" font-size="11.5" fill="#475569">（机械能会变成内能升温/散热，绝不会自发反向变回压能）</text>
+  <text x="513" y="431" font-size="12" fill="#1d5fa7" font-weight="600">• 若无泵、无水轮机、无损失 → 退化回标准 Bernoulli 方程！</text>
+</svg>

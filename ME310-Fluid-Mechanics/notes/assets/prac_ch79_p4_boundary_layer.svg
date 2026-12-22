@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 215" width="760" height="215" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <marker id="arrB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Linear Profile Momentum Integral -->
+  <rect x="14" y="14" width="366" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="197" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (a): Linear Velocity Profile u/U = y/δ</text>
+
+  <!-- Flat plate -->
+  <line x1="92" y1="168" x2="346" y2="168" stroke="#0f172a" stroke-width="3.5"/>
+  <!-- Boundary layer edge -->
+  <path d="M 92 168 Q 185 110 342 82" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="278" y="75" font-size="11.5" font-weight="600" fill="#2563eb">y = δ(x)</text>
+
+  <!-- Freestream arrows -->
+  <line x1="34" y1="90" x2="76" y2="90" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrB)"/>
+  <line x1="34" y1="126" x2="76" y2="126" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrB)"/>
+  <text x="52" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">U</text>
+
+  <!-- Linear velocity profile at x -->
+  <line x1="230" y1="168" x2="230" y2="102" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="230" y1="168" x2="294" y2="102" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="230" y1="102" x2="292" y2="102" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arrR)"/>
+  <line x1="230" y1="124" x2="271" y2="124" stroke="#dc2626" stroke-width="1.4" marker-end="url(#arrR)"/>
+  <line x1="230" y1="146" x2="250" y2="146" stroke="#dc2626" stroke-width="1.4" marker-end="url(#arrR)"/>
+  <text x="298" y="138" font-size="11" font-weight="600" fill="#dc2626">u(y) = U(y/δ)</text>
+
+  <text x="197" y="189" text-anchor="middle" font-size="11" fill="#334155">Find δ*/δ, θ/δ, and integrate τ_w = ρU²(dθ/dx)</text>
+
+  <!-- Right panel: Both-Sides Flat Plate Drag -->
+  <rect x="396" y="14" width="350" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="571" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (b): Thin Flat Plate Drag (Both Sides)</text>
+
+  <!-- Freestream -->
+  <line x1="416" y1="90" x2="462" y2="90" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="416" y1="138" x2="462" y2="138" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="438" y="118" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">U = 0.25 m/s</text>
+
+  <!-- Plate in middle -->
+  <rect x="488" y="111" width="215" height="6" fill="#334155"/>
+  <!-- Top & bottom BL -->
+  <path d="M 488 111 Q 580 76 703 68" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="M 488 117 Q 580 152 703 160" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+  <text x="595" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#1e40af">Top BL (L = 1.6 m)</text>
+  <text x="595" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#1e40af">Bottom BL (both sides!)</text>
+
+  <text x="571" y="182" text-anchor="middle" font-size="11" fill="#334155">Water: ρ = 1000 kg/m³, ν = 10⁻⁶ m²/s, width b = 1.5 m</text>
+</svg>

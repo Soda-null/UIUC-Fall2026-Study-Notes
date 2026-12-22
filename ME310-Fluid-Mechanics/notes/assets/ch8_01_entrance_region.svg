@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="40" y="34" font-size="17" font-weight="600" fill="#1e293b">入口段与充分发展流 (Entrance Region &amp; Fully Developed Flow)</text>
+
+  <!-- Boundary layer shaded regions (top and bottom) -->
+  <path d="M 110 78 L 520 78 L 520 143 Q 330 132 110 78 Z" fill="#dbeafe" opacity="0.85"/>
+  <path d="M 110 208 L 520 208 L 520 143 Q 330 154 110 208 Z" fill="#dbeafe" opacity="0.85"/>
+  <!-- Fully developed shaded region -->
+  <rect x="520" y="78" width="330" height="130" fill="#eff6ff" opacity="0.55"/>
+
+  <!-- Pipe walls -->
+  <line x1="110" y1="78" x2="850" y2="78" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="110" y1="208" x2="850" y2="208" stroke="#1e293b" stroke-width="2.6"/>
+  <!-- Rounded bell-mouth entrance -->
+  <path d="M 88 58 Q 108 58 110 78" fill="none" stroke="#1e293b" stroke-width="2.6"/>
+  <path d="M 88 228 Q 108 228 110 208" fill="none" stroke="#1e293b" stroke-width="2.6"/>
+
+  <!-- Centerline -->
+  <line x1="70" y1="143" x2="875" y2="143" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="8,5"/>
+  <text x="862" y="136" font-size="13" fill="#64748b" font-style="italic">z</text>
+
+  <!-- Boundary layer growth curves -->
+  <path d="M 110 78 Q 330 132 520 143" fill="none" stroke="#1d5fa7" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <path d="M 110 208 Q 330 154 520 143" fill="none" stroke="#1d5fa7" stroke-width="2.2" stroke-dasharray="6,4"/>
+
+  <!-- Vertical divider at z = l_e -->
+  <line x1="520" y1="62" x2="520" y2="430" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Profile 1: Uniform at entrance -->
+  <line x1="115" y1="88" x2="115" y2="198" stroke="#1d5fa7" stroke-width="1.6"/>
+  <line x1="158" y1="88" x2="158" y2="198" stroke="#1d5fa7" stroke-width="1.8"/>
+  <line x1="115" y1="96" x2="155" y2="96" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="115" y1="119" x2="155" y2="119" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="115" y1="143" x2="155" y2="143" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="115" y1="167" x2="155" y2="167" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="115" y1="190" x2="155" y2="190" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+
+  <!-- Profile 2: Developing in entrance region -->
+  <line x1="305" y1="78" x2="305" y2="208" stroke="#1d5fa7" stroke-width="1.4" opacity="0.6"/>
+  <path d="M 305 78 Q 318 106 365 112 L 365 174 Q 318 180 305 208" fill="none" stroke="#1d5fa7" stroke-width="2"/>
+  <line x1="305" y1="95" x2="326" y2="95" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="305" y1="118" x2="362" y2="118" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="305" y1="143" x2="362" y2="143" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="305" y1="168" x2="362" y2="168" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="305" y1="191" x2="326" y2="191" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+
+  <!-- Profile 3: Fully developed parabolic -->
+  <line x1="650" y1="78" x2="650" y2="208" stroke="#1d5fa7" stroke-width="1.4" opacity="0.6"/>
+  <path d="M 650 78 Q 765 143 650 208" fill="none" stroke="#1d5fa7" stroke-width="2.2"/>
+  <line x1="650" y1="98" x2="680" y2="98" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="650" y1="120" x2="700" y2="120" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="650" y1="143" x2="705" y2="143" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <line x1="650" y1="166" x2="700" y2="166" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="650" y1="188" x2="680" y2="188" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipe annotations -->
+  <text x="135" y="64" font-size="13" fill="#475569" text-anchor="middle">均匀入口速度</text>
+  <text x="235" y="138" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">无粘核心</text>
+  <text x="235" y="155" font-size="12" fill="#475569" text-anchor="middle">(inviscid core)</text>
+
+  <text x="425" y="102" font-size="13" font-weight="600" fill="#1d5fa7" text-anchor="middle">边界层生长</text>
+  <text x="425" y="118" font-size="12" fill="#1d5fa7" text-anchor="middle">(boundary layer)</text>
+
+  <text x="768" y="115" font-size="13" font-weight="600" fill="#1a7f37">剖面完全定型</text>
+  <text x="768" y="134" font-size="12" fill="#1a7f37">• 不随 z 变化</text>
+  <text x="768" y="152" font-size="12" fill="#1a7f37">• ∂p/∂z = const</text>
+
+  <!-- Dimension arrow for l_e -->
+  <line x1="112" y1="234" x2="517" y2="234" stroke="#475569" stroke-width="1.5" marker-start="url(#arrow-slate)" marker-end="url(#arrow-slate)"/>
+  <text x="315" y="254" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">入口段 Entrance Region ( ℓₑ )</text>
+  <text x="315" y="272" font-size="12" fill="#64748b" text-anchor="middle">层流: ℓₑ/D = 0.06 Re  |  湍流: ℓₑ/D = 4.4 Re¹/⁶</text>
+
+  <line x1="523" y1="234" x2="848" y2="234" stroke="#1a7f37" stroke-width="1.5" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+  <text x="685" y="254" font-size="13" font-weight="600" fill="#1a7f37" text-anchor="middle">充分发展区 Fully Developed Flow</text>
+
+  <!-- Bottom Panel: Pressure p(z) graph -->
+  <line x1="110" y1="435" x2="110" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+  <line x1="110" y1="435" x2="860" y2="435" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+  <text x="95" y="305" font-size="14" font-weight="600" fill="#1e293b" font-style="italic">p</text>
+  <text x="866" y="440" font-size="14" font-weight="600" fill="#1e293b" font-style="italic">z</text>
+  <text x="520" y="454" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">ℓₑ</text>
+
+  <!-- Linear extrapolation dashed line -->
+  <line x1="110" y1="340" x2="820" y2="424" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <!-- Actual pressure drop curve -->
+  <path d="M 110 306 Q 270 364 520 388.5 L 820 424" fill="none" stroke="#c62828" stroke-width="2.6"/>
+
+  <!-- Initial pressure drop bracket -->
+  <line x1="98" y1="306" x2="98" y2="340" stroke="#c62828" stroke-width="1.5" marker-start="url(#arrow-red)" marker-end="url(#arrow-red)"/>
+  <text x="195" y="314" font-size="12.5" font-weight="600" fill="#c62828">额外入口压降 (更陡)</text>
+  <text x="195" y="331" font-size="11.5" fill="#64748b">壁面切应力更大 + 核心流体加速</text>
+
+  <text x="675" y="392" font-size="13" font-weight="600" fill="#1a7f37" text-anchor="middle">直线下降：∂p/∂z = const</text>
+</svg>

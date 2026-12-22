@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-r2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <text x="460" y="30" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">双总体比例 (p₁ − p₂) 核心直觉：为什么 CI 不合并，检验要合并？</text>
+  <text x="460" y="50" font-size="12.5" fill="#64748b" text-anchor="middle">比的是“成功率 / 占比”（如 A 药 65% vs B 药 74%），永远用正态 z 分布，具体公式见下方正文</text>
+
+  <!-- Divider -->
+  <line x1="460" y1="68" x2="460" y2="298" stroke="#e2e8f0" stroke-width="1.8"/>
+
+  <!-- Left Panel: CI (Unpooled) -->
+  <rect x="25" y="70" width="410" height="222" rx="12" fill="#f8fafc" stroke="#1d5fa7" stroke-width="1.8"/>
+  <text x="230" y="96" font-size="15" font-weight="700" fill="#1d5fa7" text-anchor="middle">1. 置信区间 (CI) — 不合并！</text>
+  <text x="230" y="116" font-size="12" fill="#475569" text-anchor="middle">不知道两边真实比例相不相等，只能各算各的</text>
+
+  <rect x="55" y="136" width="145" height="68" rx="8" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.5"/>
+  <text x="127" y="162" font-size="13.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">第 1 组桶</text>
+  <text x="127" y="185" font-size="12" fill="#1d5fa7" text-anchor="middle">用自己的样本比例</text>
+
+  <rect x="260" y="136" width="145" height="68" rx="8" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.5"/>
+  <text x="332" y="162" font-size="13.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">第 2 组桶</text>
+  <text x="332" y="185" font-size="12" fill="#1d5fa7" text-anchor="middle">用自己的样本比例</text>
+
+  <text x="230" y="175" font-size="18" font-weight="700" fill="#64748b" text-anchor="middle">≠</text>
+
+  <rect x="55" y="220" width="350" height="54" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="230" y="244" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">结论：估算差值区间，各自代入各自的样本比例</text>
+  <text x="230" y="263" font-size="11.5" fill="#475569" text-anchor="middle">（千万别把两组倒在一起算合并比例！）</text>
+
+  <!-- Right Panel: Hypothesis Test (Pooled) -->
+  <rect x="485" y="70" width="410" height="222" rx="12" fill="#fef2f2" stroke="#c62828" stroke-width="1.8"/>
+  <text x="690" y="96" font-size="15" font-weight="700" fill="#c62828" text-anchor="middle">2. 假设检验 (H₀: p₁ = p₂) — 要合并！</text>
+  <text x="690" y="116" font-size="12" fill="#475569" text-anchor="middle">先假定 H₀ 成立，两边其实是从同一大池子抽出来的</text>
+
+  <rect x="505" y="138" width="92" height="48" rx="6" fill="#fee2e2" stroke="#c62828" stroke-width="1.3"/>
+  <text x="551" y="160" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">第 1 组</text>
+  <text x="551" y="177" font-size="11" fill="#7f1d1d" text-anchor="middle">y₁ 次 / n₁</text>
+
+  <rect x="783" y="138" width="92" height="48" rx="6" fill="#fee2e2" stroke="#c62828" stroke-width="1.3"/>
+  <text x="829" y="160" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">第 2 组</text>
+  <text x="829" y="177" font-size="11" fill="#7f1d1d" text-anchor="middle">y₂ 次 / n₂</text>
+
+  <line x1="597" y1="162" x2="622" y2="168" stroke="#c62828" stroke-width="1.8" marker-end="url(#arr-r2)"/>
+  <line x1="783" y1="162" x2="758" y2="168" stroke="#c62828" stroke-width="1.8" marker-end="url(#arr-r2)"/>
+
+  <rect x="625" y="136" width="130" height="64" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.8"/>
+  <text x="690" y="159" font-size="13" font-weight="700" fill="#7f1d1d" text-anchor="middle">倒进同一个桶</text>
+  <text x="690" y="179" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">合并比例 p_pool</text>
+  <text x="690" y="194" font-size="11" fill="#7f1d1d" text-anchor="middle">(y₁+y₂) / (n₁+n₂)</text>
+
+  <rect x="515" y="220" width="350" height="54" rx="8" fill="#ffffff" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="690" y="244" font-size="12.5" font-weight="700" fill="#991b1b" text-anchor="middle">结论：分母标准误两边统一代入这个合并比例</text>
+  <text x="690" y="263" font-size="11.5" fill="#475569" text-anchor="middle">（仅限检验 H₀: p₁ = p₂ 时使用）</text>
+
+  <!-- Bottom note -->
+  <rect x="25" y="308" width="870" height="36" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <text x="460" y="331" font-size="12.5" font-weight="600" fill="#92400e" text-anchor="middle">★ 防混口诀：比例只用 z 分布（不用 t！）；CI 各算各，检验 H₀: p₁ = p₂ 倒一起。</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 215" width="760" height="215" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <marker id="arrB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Cyclist Headwind / Tailwind -->
+  <rect x="14" y="14" width="356" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="192" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (a): Cyclist Power in Headwind / Tailwind</text>
+
+  <!-- Ground -->
+  <line x1="34" y1="158" x2="352" y2="158" stroke="#334155" stroke-width="2"/>
+  <!-- Simple bike -->
+  <circle cx="152" cy="144" r="13" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="212" cy="144" r="13" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <polyline points="152,144 176,122 204,122 212,144" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="192" cy="100" r="7" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="172" y1="122" x2="188" y2="106" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Ground speed arrow -->
+  <line x1="155" y1="76" x2="232" y2="76" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text x="194" y="67" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">U_abs = 10 m/s</text>
+
+  <!-- Wind arrows -->
+  <line x1="336" y1="108" x2="266" y2="108" stroke="#dc2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="301" y="99" text-anchor="middle" font-size="10.5" font-weight="600" fill="#dc2626">Headwind 5 m/s</text>
+  <line x1="42" y1="108" x2="112" y2="108" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="77" y="99" text-anchor="middle" font-size="10.5" font-weight="600" fill="#2563eb">Tailwind 5 m/s</text>
+
+  <text x="192" y="182" text-anchor="middle" font-size="11" fill="#334155">A = 0.50 m², C_D = 0.80, ρ = 1.2 kg/m³</text>
+
+  <!-- Right panel: Airfoil Lift, Drag & Circulation -->
+  <rect x="386" y="14" width="360" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="566" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Part (b): UAV Wing Lift, Drag &amp; Circulation Γ</text>
+
+  <!-- Freestream -->
+  <line x1="406" y1="120" x2="466" y2="120" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrB)"/>
+  <text x="436" y="109" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">U = 25 m/s</text>
+
+  <!-- Airfoil shape -->
+  <path d="M 498 118 Q 530 92 642 124 Q 545 129 498 118 Z" fill="#dbeafe" stroke="#1e40af" stroke-width="2.2"/>
+
+  <!-- Lift & Drag vectors -->
+  <line x1="564" y1="112" x2="564" y2="54" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text x="578" y="68" font-size="12" font-weight="700" fill="#059669">L (Lift)</text>
+  <line x1="646" y1="122" x2="710" y2="122" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrR)"/>
+  <text x="680" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">D (Drag)</text>
+
+  <!-- Clockwise circulation arc -->
+  <path d="M 526 146 A 46 28 0 0 1 526 88" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 2" marker-end="url(#arrB)"/>
+  <text x="502" y="156" font-size="11" font-weight="700" fill="#7c3aed">Γ (clockwise)</text>
+
+  <text x="566" y="182" text-anchor="middle" font-size="11" fill="#334155">Span b = 4.0 m, chord c = 0.50 m, C_L = 0.80, C_D = 0.05</text>
+</svg>

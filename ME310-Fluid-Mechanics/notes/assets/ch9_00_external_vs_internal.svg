@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="e-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="e-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="e-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="38" y="34" font-size="17" font-weight="600" fill="#1e293b">什么是“物体绕流”？(内流 vs 外流 &amp; 升阻力来源)</text>
+
+  <!-- Left Panel: Internal vs External -->
+  <!-- Box 1: Internal Flow (Ch 8) -->
+  <rect x="38" y="54" width="380" height="122" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="56" y="78" font-size="13.5" font-weight="700" fill="#475569">Ch 8 内流 (Internal Flow)：固体包着流体</text>
+  <!-- Pipe -->
+  <rect x="85" y="96" width="240" height="44" fill="#dbeafe" opacity="0.8"/>
+  <line x1="85" y1="96" x2="325" y2="96" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="85" y1="140" x2="325" y2="140" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="115" y1="110" x2="290" y2="110" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <line x1="115" y1="126" x2="290" y2="126" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <text x="228" y="164" font-size="12" fill="#64748b" text-anchor="middle">流体被关在管道里面流（如水管、风道）</text>
+
+  <!-- Box 2: External Flow (Ch 9) -->
+  <rect x="38" y="192" width="380" height="145" rx="10" fill="#eff6ff" stroke="#1d5fa7" stroke-width="1.6"/>
+  <text x="56" y="216" font-size="13.5" font-weight="700" fill="#1d5fa7">Ch 9 物体绕流 (External Flow)：流体包着物体</text>
+  <!-- Streamlines wrapping around cylinder -->
+  <path d="M 65 245 L 150 245 Q 205 222 260 245 L 385 245" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <path d="M 65 262 L 145 262 Q 205 234 265 262 L 385 262" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <path d="M 65 292 L 145 292 Q 205 320 265 292 L 385 292" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <path d="M 65 309 L 150 309 Q 205 332 260 309 L 385 309" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <!-- Immersed body -->
+  <circle cx="205" cy="277" r="24" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="205" y="282" font-size="11.5" font-weight="700" fill="#1e293b" text-anchor="middle">物体</text>
+  <text x="228" y="330" font-size="12" fill="#1d5fa7" text-anchor="middle">流体从外面绕过物体（飞机、汽车、桥墩、球）</text>
+
+  <!-- Divider -->
+  <line x1="444" y1="54" x2="444" y2="340" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Right Panel: Forces on an Airfoil in External Flow -->
+  <text x="470" y="72" font-size="14.5" font-weight="700" fill="#1e293b">绕流中的“两只手”：压强 p + 剪应力 τw → 升力 L + 阻力 D</text>
+
+  <!-- Incoming flow U -->
+  <line x1="472" y1="185" x2="532" y2="185" stroke="#1d5fa7" stroke-width="2.4" marker-end="url(#e-b)"/>
+  <line x1="472" y1="215" x2="532" y2="215" stroke="#1d5fa7" stroke-width="2.4" marker-end="url(#e-b)"/>
+  <text x="500" y="172" font-size="14" font-weight="700" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Airfoil shape -->
+  <path d="M 565 198 C 565 155, 650 142, 835 206 C 720 218, 565 232, 565 198 Z" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.5"/>
+
+  <!-- Pressure arrows (normal to surface) -->
+  <!-- Top suction (pointing outward/up) -->
+  <line x1="630" y1="158" x2="622" y2="124" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <line x1="680" y1="160" x2="684" y2="128" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <line x1="735" y1="173" x2="742" y2="148" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <text x="720" y="132" font-size="12" font-weight="600" fill="#1d5fa7">压强吸力 p &lt; 0 (垂直表面)</text>
+
+  <!-- Bottom push (pointing inward/up) -->
+  <line x1="625" y1="252" x2="625" y2="225" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <line x1="685" y1="248" x2="685" y2="222" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#e-b)"/>
+  <text x="658" y="272" font-size="12" font-weight="600" fill="#1d5fa7" text-anchor="middle">底部高压 p &gt; 0 (往上顶)</text>
+
+  <!-- Shear stress arrows (tangent along surface) -->
+  <path d="M 595 162 Q 625 150 652 152" fill="none" stroke="#c62828" stroke-width="2" marker-end="url(#e-r)"/>
+  <path d="M 745 170 Q 778 180 808 193" fill="none" stroke="#c62828" stroke-width="2" marker-end="url(#e-r)"/>
+  <text x="822" y="168" font-size="12" font-weight="600" fill="#c62828" text-anchor="middle">剪应力 τw</text>
+  <text x="822" y="184" font-size="11" fill="#c62828" text-anchor="middle">(贴壁摩擦)</text>
+
+  <!-- Net Resultant Lift & Drag arrows -->
+  <line x1="665" y1="196" x2="665" y2="96" stroke="#1a7f37" stroke-width="3.2" marker-end="url(#e-g)"/>
+  <text x="676" y="108" font-size="14" font-weight="700" fill="#1a7f37">升力 L (垂直来流)</text>
+
+  <line x1="665" y1="196" x2="778" y2="196" stroke="#c62828" stroke-width="3.2" marker-end="url(#e-r)"/>
+  <text x="842" y="232" font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">阻力 D (顺着来流)</text>
+
+  <!-- Summary note -->
+  <rect x="470" y="290" width="415" height="46" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="677" y="318" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">一句话记住：流体绕过物体，用 p 和 τw 两只手合成 L 与 D！</text>
+</svg>

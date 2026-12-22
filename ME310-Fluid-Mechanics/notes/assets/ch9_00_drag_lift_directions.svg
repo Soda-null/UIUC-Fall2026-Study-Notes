@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="ar-o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#cbd5e1" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Title -->
+  <text x="32" y="32" font-size="17" font-weight="700" fill="#1e293b">外流受力方向判定：压强 p、剪应力 τw → 阻力 D 与 升力 L（对应课件 p.2–3, p.6）</text>
+
+  <!-- ==================== LEFT PANEL: Surface Element Decomposition ==================== -->
+  <rect x="26" y="48" width="470" height="394" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="44" y="74" font-size="14.5" font-weight="700" fill="#1e293b">① 微元表面受力拆解（先看“两只手”往哪推）</text>
+
+  <!-- Incoming flow U -->
+  <line x1="48" y1="158" x2="108" y2="158" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <line x1="48" y1="184" x2="108" y2="184" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <line x1="48" y1="210" x2="108" y2="210" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#ar-b)"/>
+  <text x="78" y="144" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Body interior (slanted wall cross-section below-right of surface, thin so it never overlaps labels) -->
+  <polygon points="130,278 308,153 321,172 143,297" fill="url(#hatch)" opacity="0.9"/>
+  <line x1="130" y1="278" x2="308" y2="153" stroke="#334155" stroke-width="3"/>
+  <text x="148" y="314" font-size="12" font-weight="600" fill="#64748b">物体内部 (Body)</text>
+  <text x="148" y="128" font-size="12" font-weight="600" fill="#1d5fa7">外部流体 (Fluid)</text>
+
+  <!-- Surface element dA highlight around P=(225, 211) -->
+  <!-- Tangent vector t = (0.819, -0.574), Normal inward n = (0.574, 0.819) -->
+  <line x1="205" y1="225" x2="245" y2="197" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round"/>
+  <text x="192" y="246" font-size="12.5" font-weight="700" fill="#0f172a">dA</text>
+
+  <!-- Reference horizontal (Drag direction, +x) & vertical (Lift direction, +y up) at P=(225, 211) -->
+  <line x1="225" y1="211" x2="388" y2="211" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <text x="394" y="215" font-size="12" font-weight="700" fill="#475569">+D 方向</text>
+  <line x1="225" y1="211" x2="225" y2="108" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <text x="225" y="100" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">+L 方向</text>
+
+  <!-- Right-angle symbol between p dA and tau_w dA at P=(225, 211) -->
+  <polyline points="237,203 245,214 233,223" fill="none" stroke="#475569" stroke-width="1.4"/>
+
+  <!-- Pressure force p dA (RED): perpendicular inward from P=(225,211) to (282, 293) (len=100) -->
+  <line x1="225" y1="211" x2="282" y2="293" stroke="#c62828" stroke-width="3" marker-end="url(#ar-r)"/>
+  <text x="292" y="304" font-size="13.5" font-weight="700" fill="#c62828">p dA（垂直往里压）</text>
+
+  <!-- Angle theta arc between +x and p dA (0° to 55° clockwise) -->
+  <path d="M 263 211 A 38 38 0 0 1 247 242" fill="none" stroke="#c62828" stroke-width="1.8"/>
+  <text x="266" y="233" font-size="13" font-weight="700" fill="#c62828">θ</text>
+
+  <!-- Projection dashed lines for p dA -->
+  <line x1="282" y1="211" x2="282" y2="293" stroke="#c62828" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="288" y="258" font-size="11.5" font-weight="600" fill="#c62828">−p sinθ (向下)</text>
+  <text x="249" y="205" font-size="10.5" font-weight="600" fill="#c62828" text-anchor="middle">+p cosθ</text>
+
+  <!-- Wall shear force tau_w dA (GREEN): tangent along flow from P=(225,211) to (315, 148) (len=110) -->
+  <line x1="225" y1="211" x2="315" y2="148" stroke="#1a7f37" stroke-width="3" marker-end="url(#ar-g)"/>
+  <text x="322" y="142" font-size="13.5" font-weight="700" fill="#1a7f37">τw dA（贴面顺流蹭）</text>
+
+  <!-- Angle 90-theta arc between +x and tau_w dA -->
+  <path d="M 274 211 A 49 49 0 0 0 265 183" fill="none" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="280" y="196" font-size="10.5" font-weight="600" fill="#1a7f37">90°−θ</text>
+
+  <!-- Projection dashed lines for tau_w dA -->
+  <line x1="315" y1="211" x2="315" y2="148" stroke="#1a7f37" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="321" y="182" font-size="11.5" font-weight="600" fill="#1a7f37">+τw cosθ (向上)</text>
+
+  <!-- Formula Summary Box inside Left Panel -->
+  <rect x="42" y="344" width="438" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="58" y="368" font-size="13" font-weight="700" fill="#1e293b">沿来流方向拆 (Drag)：</text>
+  <text x="206" y="368" font-size="13" font-weight="700" fill="#1d5fa7">dD = </text>
+  <text x="242" y="368" font-size="13" font-weight="700" fill="#c62828">+p dA cosθ</text>
+  <text x="324" y="368" font-size="13" font-weight="700" fill="#1a7f37"> + τw dA sinθ</text>
+
+  <text x="58" y="395" font-size="13" font-weight="700" fill="#1e293b">垂直来流方向拆 (Lift)：</text>
+  <text x="206" y="395" font-size="13" font-weight="700" fill="#b45309">dL = </text>
+  <text x="242" y="395" font-size="13" font-weight="700" fill="#c62828">−p dA sinθ</text>
+  <text x="324" y="395" font-size="13" font-weight="700" fill="#1a7f37"> + τw dA cosθ</text>
+
+  <text x="58" y="418" font-size="11" fill="#64748b">口诀：p 永远垂直表面向里戳；τw 永远贴着表面顺流拽；D 和 L 永远以“来流 U”为基准！</text>
+
+  <!-- ==================== TOP-RIGHT PANEL: Macroscopic Airfoil ==================== -->
+  <rect x="514" y="48" width="380" height="172" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="532" y="74" font-size="14.5" font-weight="700" fill="#1e293b">② 整体合力方向：以“来流 U”定 D 和 L</text>
+
+  <!-- Incoming flow U -->
+  <line x1="534" y1="145" x2="594" y2="145" stroke="#1d5fa7" stroke-width="2.4" marker-end="url(#ar-b)"/>
+  <text x="564" y="135" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Airfoil shape (tilted slightly nose up) -->
+  <path d="M 632 146 C 634 114, 705 110, 818 164 C 745 154, 650 172, 632 146 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2.2"/>
+
+  <!-- Lift L arrow (up, perpendicular to U) -->
+  <line x1="705" y1="142" x2="705" y2="90" stroke="#b45309" stroke-width="3" marker-end="url(#ar-o)"/>
+  <text x="716" y="104" font-size="13" font-weight="700" fill="#b45309">升力 L (⊥ U)</text>
+
+  <!-- Drag D arrow (right, parallel to U) -->
+  <line x1="705" y1="142" x2="788" y2="142" stroke="#1d5fa7" stroke-width="3" marker-end="url(#ar-b)"/>
+  <text x="795" y="146" font-size="13" font-weight="700" fill="#1d5fa7">阻力 D (∥ U)</text>
+
+  <!-- Resultant Force F (dashed) -->
+  <line x1="705" y1="142" x2="762" y2="104" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#ar-s)"/>
+  <text x="768" y="102" font-size="11.5" fill="#475569">总合力 F</text>
+
+  <text x="532" y="205" font-size="12" fill="#475569">⚠️ 无论机翼仰角怎么斜，<tspan font-weight="700" fill="#1d5fa7">D 永远平行 U</tspan>，<tspan font-weight="700" fill="#b45309">L 永远垂直 U</tspan>！</text>
+
+  <!-- ==================== BOTTOM-RIGHT PANEL: Flat Plate Two Extremes ==================== -->
+  <rect x="514" y="234" width="380" height="208" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="532" y="260" font-size="14.5" font-weight="700" fill="#1e293b">③ 两个极限验证：横板 vs 竖板（课件 p.6）</text>
+
+  <!-- Sub-case A: Horizontal Plate -->
+  <text x="532" y="286" font-size="12.5" font-weight="700" fill="#1a7f37">A. 水平顺风放 (θ = 90°)</text>
+  <line x1="532" y1="322" x2="564" y2="322" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <text x="548" y="313" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">U</text>
+  <!-- Plate -->
+  <rect x="580" y="319" width="105" height="6" fill="#334155"/>
+  <!-- Pressure arrows top & bottom (cancel) -->
+  <line x1="612" y1="296" x2="612" y2="316" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="652" y1="296" x2="652" y2="316" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="612" y1="348" x2="612" y2="328" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="652" y1="348" x2="652" y2="328" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <text x="665" y="305" font-size="11" font-weight="700" fill="#c62828">p 抵消</text>
+  <!-- Shear arrows along plate -->
+  <line x1="590" y1="313" x2="626" y2="313" stroke="#1a7f37" stroke-width="2" marker-end="url(#ar-g)"/>
+  <line x1="636" y1="313" x2="672" y2="313" stroke="#1a7f37" stroke-width="2" marker-end="url(#ar-g)"/>
+  <line x1="590" y1="331" x2="626" y2="331" stroke="#1a7f37" stroke-width="2" marker-end="url(#ar-g)"/>
+  <line x1="636" y1="331" x2="672" y2="331" stroke="#1a7f37" stroke-width="2" marker-end="url(#ar-g)"/>
+  <text x="532" y="372" font-size="11.5" fill="#475569">p 上下抵消 → L = 0</text>
+  <text x="532" y="390" font-size="11.5" font-weight="700" fill="#1a7f37">D 100% 来自 τw（摩擦阻力）</text>
+
+  <!-- Divider -->
+  <line x1="712" y1="274" x2="712" y2="426" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Sub-case B: Vertical Plate -->
+  <text x="724" y="286" font-size="12.5" font-weight="700" fill="#c62828">B. 竖直迎风放 (θ = 0°)</text>
+  <line x1="724" y1="326" x2="748" y2="326" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <text x="736" y="316" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">U</text>
+  <!-- Plate -->
+  <rect x="786" y="294" width="6" height="68" fill="#334155"/>
+  <!-- Front high pressure -->
+  <line x1="756" y1="306" x2="783" y2="306" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="752" y1="328" x2="783" y2="328" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <line x1="756" y1="350" x2="783" y2="350" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <text x="762" y="372" font-size="10.5" font-weight="700" fill="#c62828" text-anchor="middle">前高压</text>
+  <!-- Back low pressure -->
+  <line x1="812" y1="308" x2="795" y2="308" stroke="#c62828" stroke-width="1.3" stroke-dasharray="2,2" marker-end="url(#ar-r)"/>
+  <line x1="812" y1="328" x2="795" y2="328" stroke="#c62828" stroke-width="1.3" stroke-dasharray="2,2" marker-end="url(#ar-r)"/>
+  <line x1="812" y1="348" x2="795" y2="348" stroke="#c62828" stroke-width="1.3" stroke-dasharray="2,2" marker-end="url(#ar-r)"/>
+  <text x="816" y="372" font-size="10.5" fill="#64748b" text-anchor="middle">后低压</text>
+  <!-- Shear arrows up & down (cancel) -->
+  <line x1="780" y1="322" x2="780" y2="298" stroke="#1a7f37" stroke-width="1.6" marker-end="url(#ar-g)"/>
+  <line x1="780" y1="334" x2="780" y2="358" stroke="#1a7f37" stroke-width="1.6" marker-end="url(#ar-g)"/>
+  <text x="838" y="330" font-size="10.5" font-weight="700" fill="#1a7f37">τw 上下</text>
+  <text x="838" y="344" font-size="10.5" font-weight="700" fill="#1a7f37">抵消</text>
+
+  <text x="724" y="390" font-size="11.5" fill="#475569">τw 对称抵消 → L = 0</text>
+  <text x="724" y="408" font-size="11.5" font-weight="700" fill="#c62828">D 100% 来自 p（压差阻力）</text>
+  <text x="532" y="428" font-size="11.5" fill="#64748b">（把 θ=90° 和 θ=0° 代入左图公式，秒得上述结论！）</text>
+</svg>

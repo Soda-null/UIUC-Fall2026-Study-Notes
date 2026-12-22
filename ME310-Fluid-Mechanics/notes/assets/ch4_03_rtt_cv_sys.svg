@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="600" fill="#1e293b">雷诺输运定理 (RTT)：把“跟着物质跑 (System)”翻译成“守着窗口看 (CV)”</text>
+
+  <!-- Left Panel: t and t+dt derivation -->
+  <rect x="28" y="52" width="494" height="302" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="275" y="76" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">一维直观推导：t 时刻重合，t + δt 时刻系统滑出 (p.10)</text>
+
+  <!-- Top sub-diagram: time t -->
+  <text x="72" y="106" font-size="13" font-weight="700" fill="#1d5fa7">时刻 t：</text>
+  <!-- Diverging duct -->
+  <path d="M 145 110 L 345 92 L 345 162 L 145 144 Z" fill="#dbeafe" opacity="0.75"/>
+  <line x1="120" y1="112" x2="375" y2="89" stroke="#334155" stroke-width="2.6"/>
+  <line x1="120" y1="142" x2="375" y2="165" stroke="#334155" stroke-width="2.6"/>
+  <!-- Dashed CV boundary -->
+  <line x1="145" y1="110" x2="145" y2="144" stroke="#334155" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="345" y1="92" x2="345" y2="162" stroke="#334155" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="245" y="132" font-size="14" font-weight="700" fill="#1d5fa7" text-anchor="middle">CV = SYS (完全重合)</text>
+  <line x1="94" y1="127" x2="136" y2="127" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <text x="108" y="120" font-size="12" font-weight="700" fill="#1d5fa7">U₁</text>
+  <line x1="354" y1="127" x2="398" y2="127" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <text x="378" y="120" font-size="12" font-weight="700" fill="#1d5fa7">U₂</text>
+
+  <!-- Bottom sub-diagram: time t + dt -->
+  <text x="72" y="218" font-size="13" font-weight="700" fill="#c62828">时刻 t+δt：</text>
+  <!-- Region I (left inside CV, newly entered) -->
+  <path d="M 145 218 L 195 213 L 195 259 L 145 254 Z" fill="#fef3c7" opacity="0.9"/>
+  <!-- Overlap (CV - I) -->
+  <path d="M 195 213 L 345 199 L 345 273 L 195 259 Z" fill="#dbeafe" opacity="0.75"/>
+  <!-- Region II (exited to right of CV) -->
+  <path d="M 345 199 L 395 194 L 395 278 L 345 273 Z" fill="#fee2e2" opacity="0.85"/>
+
+  <!-- Duct walls -->
+  <line x1="120" y1="220" x2="430" y2="191" stroke="#334155" stroke-width="2.6"/>
+  <line x1="120" y1="252" x2="430" y2="281" stroke="#334155" stroke-width="2.6"/>
+  <!-- Fixed CV dashed lines -->
+  <line x1="145" y1="218" x2="145" y2="254" stroke="#334155" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <line x1="345" y1="199" x2="345" y2="273" stroke="#334155" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <!-- Moved SYS solid red boundaries -->
+  <line x1="195" y1="213" x2="195" y2="259" stroke="#c62828" stroke-width="2.2"/>
+  <line x1="395" y1="194" x2="395" y2="278" stroke="#c62828" stroke-width="2.2"/>
+
+  <!-- Region labels -->
+  <text x="170" y="241" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle">I (进)</text>
+  <text x="270" y="241" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">CV − I</text>
+  <text x="370" y="241" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">II (出)</text>
+
+  <!-- Width labels U1*dt, U2*dt -->
+  <text x="170" y="278" font-size="11.5" font-weight="600" fill="#b45309" text-anchor="middle">U₁δt</text>
+  <text x="370" y="295" font-size="11.5" font-weight="600" fill="#c62828" text-anchor="middle">U₂δt</text>
+  <text x="275" y="328" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">B_sys(t+δt) = B_CV(t+δt) − B_I (流入) + B_II (流出)</text>
+  <text x="275" y="346" font-size="11.5" fill="#475569" text-anchor="middle">⇒ DB_sys/Dt = ∂B_CV/∂t + (Ḃ_out − Ḃ_in)</text>
+
+  <!-- Right Panel: 3D General CV & Outward Normal Sign Rule -->
+  <rect x="540" y="52" width="352" height="302" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="716" y="76" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">三维通用版：外法向矢量 n 定正负号 (p.11–12)</text>
+
+  <!-- Arbitrary CV blob -->
+  <ellipse cx="716" cy="176" rx="88" ry="62" fill="#dbeafe" opacity="0.65" stroke="#334155" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="716" y="172" font-size="14" font-weight="700" fill="#1d5fa7" text-anchor="middle">控制体 CV</text>
+  <text x="716" y="191" font-size="11.5" fill="#475569" text-anchor="middle">边界表面 ∂CV</text>
+
+  <!-- Inflow on left -->
+  <circle cx="630" cy="168" r="4" fill="#1a7f37"/>
+  <line x1="630" y1="168" x2="584" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#ar-s)"/>
+  <text x="580" y="156" font-size="12" font-weight="700" fill="#334155" text-anchor="end">n (向外)</text>
+  <line x1="590" y1="186" x2="646" y2="178" stroke="#1a7f37" stroke-width="2.4" marker-end="url(#ar-g)"/>
+  <text x="585" y="194" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="end">u (流入)</text>
+  <rect x="554" y="210" width="110" height="36" rx="6" fill="#ecfdf5" stroke="#86efac" stroke-width="1.2"/>
+  <text x="609" y="226" font-size="11.5" font-weight="700" fill="#166534" text-anchor="middle">流入：u · n &lt; 0</text>
+  <text x="609" y="241" font-size="11" fill="#166534" text-anchor="middle">(负通量)</text>
+
+  <!-- Outflow on right -->
+  <circle cx="802" cy="168" r="4" fill="#c62828"/>
+  <line x1="802" y1="168" x2="848" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#ar-s)"/>
+  <text x="854" y="158" font-size="12" font-weight="700" fill="#334155">n (向外)</text>
+  <line x1="786" y1="176" x2="846" y2="188" stroke="#c62828" stroke-width="2.4" marker-end="url(#ar-r)"/>
+  <text x="852" y="196" font-size="12" font-weight="700" fill="#c62828">u (流出)</text>
+  <rect x="768" y="210" width="112" height="36" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="824" y="226" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">流出：u · n &gt; 0</text>
+  <text x="824" y="241" font-size="11" fill="#7f1d1d" text-anchor="middle">(正通量)</text>
+
+  <!-- General RTT Formula Box -->
+  <rect x="558" y="264" width="316" height="76" rx="8" fill="#ffffff" stroke="#1d5fa7" stroke-width="1.6"/>
+  <text x="716" y="288" font-size="13.5" font-weight="700" fill="#1e293b" text-anchor="middle">DB_sys/Dt = ∂/∂t ∫_CV ρb dV + ∫_∂CV ρb (u·n) dA</text>
+  <text x="716" y="311" font-size="11.5" fill="#1d5fa7" text-anchor="middle">其中 B = b · m （b 为单位质量的物理量）</text>
+  <text x="716" y="330" font-size="11.5" fill="#475569" text-anchor="middle">质量 b=1 ｜ 动量 b=u ｜ 动能 b=u²/2</text>
+
+  <!-- Bottom Analogy Bar: RTT <-> Material Derivative -->
+  <rect x="28" y="368" width="864" height="56" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="460" y="391" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">老师点睛之笔：RTT 就是“一群质点集合版”的物质导数！</text>
+  <text x="460" y="413" font-size="12" fill="#334155" text-anchor="middle">DB_sys/Dt (拉格朗日总变化) ⇔ Du/Dt  ｜  ∂B_CV/∂t (内部局部变化) ⇔ ∂u/∂t  ｜  ∫_∂CV ρb(u·n)dA (边界净对流流出) ⇔ (u·∇)u</text>
+</svg>

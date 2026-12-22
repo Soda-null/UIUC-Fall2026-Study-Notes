@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">流体微分运动学直觉：散度 (Divergence)、旋度/涡量 (Vorticity) 与流函数 (Stream Function)</text>
+
+  <!-- Panel 1: Divergence (Left Top) -->
+  <rect x="28" y="54" width="420" height="186" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="46" y="78" font-size="14" font-weight="700" fill="#1d5fa7">1. 散度 ∇·u = 体积膨胀率 (Volumetric Dilatation Rate)</text>
+
+  <!-- Dilatation (>0) -->
+  <circle cx="105" cy="142" r="4" fill="#c62828"/>
+  <line x1="105" y1="132" x2="105" y2="104" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="105" y1="152" x2="105" y2="180" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="95" y1="142" x2="67" y2="142" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="115" y1="142" x2="143" y2="142" stroke="#c62828" stroke-width="1.8" marker-end="url(#ar-r)"/>
+  <line x1="98" y1="135" x2="78" y2="115" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="112" y1="135" x2="132" y2="115" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="98" y1="149" x2="78" y2="169" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="112" y1="149" x2="132" y2="169" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <text x="105" y="204" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">∇·u &gt; 0：膨胀 (Dilatation)</text>
+  <text x="105" y="222" font-size="11.5" fill="#64748b" text-anchor="middle">微团向外鼓胀</text>
+
+  <!-- Compression (<0) -->
+  <circle cx="255" cy="142" r="4" fill="#1d5fa7"/>
+  <line x1="255" y1="104" x2="255" y2="130" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="255" y1="180" x2="255" y2="154" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="217" y1="142" x2="243" y2="142" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="293" y1="142" x2="267" y2="142" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="228" y1="115" x2="246" y2="133" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="282" y1="115" x2="264" y2="133" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="228" y1="169" x2="246" y2="151" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="282" y1="169" x2="264" y2="151" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <text x="255" y="204" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">∇·u &lt; 0：压缩 (Compression)</text>
+  <text x="255" y="222" font-size="11.5" fill="#64748b" text-anchor="middle">微团向内挤压</text>
+
+  <!-- Incompressible (=0) -->
+  <rect x="338" y="102" width="96" height="82" rx="8" fill="#dcfce7" stroke="#1a7f37" stroke-width="1.6"/>
+  <text x="386" y="128" font-size="13.5" font-weight="700" fill="#1a7f37" text-anchor="middle">∇·u = 0</text>
+  <text x="386" y="149" font-size="12" font-weight="600" fill="#1e293b" text-anchor="middle">不可压流动</text>
+  <text x="386" y="167" font-size="11" fill="#475569" text-anchor="middle">进 = 出，体积不变</text>
+  <text x="386" y="204" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="middle">∂u/∂x + ∂v/∂y + ∂w/∂z = 0</text>
+
+  <!-- Panel 2: Streamfunction (Left Bottom) -->
+  <rect x="28" y="256" width="420" height="194" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="46" y="280" font-size="14" font-weight="700" fill="#1a7f37">2. 流函数 ψ：不仅画流线，还藏着“流量”与“快慢”</text>
+
+  <!-- Streamlines with varying spacing -->
+  <path d="M 52 308 Q 160 304 265 308" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <path d="M 52 346 Q 160 342 265 346" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <path d="M 52 372 Q 160 368 265 372" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <path d="M 52 388 Q 160 384 265 388" fill="none" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <path d="M 52 400 Q 160 396 265 400" fill="none" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+
+  <text x="275" y="312" font-size="11.5" fill="#1d5fa7" font-weight="600">ψ = 0.5</text>
+  <text x="275" y="350" font-size="11.5" fill="#1d5fa7" font-weight="600">ψ = 0.4</text>
+  <text x="275" y="376" font-size="11.5" fill="#1d5fa7" font-weight="600">ψ = 0.3</text>
+  <text x="275" y="392" font-size="11.5" fill="#c62828" font-weight="700">ψ = 0.2</text>
+  <text x="275" y="406" font-size="11.5" fill="#c62828" font-weight="700">ψ = 0.1</text>
+
+  <!-- Callouts on right side of Panel 2 -->
+  <rect x="330" y="298" width="106" height="58" rx="6" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.2"/>
+  <text x="383" y="318" font-size="11.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">两线间流量</text>
+  <text x="383" y="336" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">Q = ψ₂ − ψ₁</text>
+  <text x="383" y="350" font-size="10.5" fill="#475569" text-anchor="middle">相邻等差 Δψ 相同</text>
+
+  <rect x="330" y="366" width="106" height="62" rx="6" fill="#fee2e2" stroke="#c62828" stroke-width="1.2"/>
+  <text x="383" y="385" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">越密越快！</text>
+  <text x="383" y="402" font-size="10.5" fill="#475569" text-anchor="middle">同样流量挤过窄缝</text>
+  <text x="383" y="418" font-size="10.5" font-weight="600" fill="#c62828" text-anchor="middle">⇒ 下方流速最快</text>
+
+  <text x="46" y="434" font-size="11.5" fill="#334155" font-weight="600">适用前提：仅需 2D + 不可压（老师划掉 Steady：非稳态也能用！）</text>
+
+  <!-- Panel 3: Vorticity & Free Vortex Intuition (Right full height) -->
+  <rect x="468" y="54" width="424" height="396" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="486" y="78" font-size="14" font-weight="700" fill="#c62828">3. 涡量 ω = ∇×u = 2θ̇：绕圈跑 ≠ 微团在自转！</text>
+
+  <!-- Sub-panel 3A: Rotational (Solid-body / Forced vortex) -->
+  <rect x="486" y="94" width="388" height="152" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="502" y="116" font-size="13" font-weight="700" fill="#c62828">有旋流 (Rotational, ω ≠ 0)：像旋转木马 / 搅拌咖啡</text>
+
+  <!-- Circular path -->
+  <circle cx="578" cy="182" r="46" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="578" cy="182" r="3" fill="#334155"/>
+  <!-- Rotating arrow crosses at 4 positions (orientation rotates!) -->
+  <!-- Right: vertical up arrow -->
+  <line x1="624" y1="194" x2="624" y2="170" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <line x1="614" y1="182" x2="634" y2="182" stroke="#334155" stroke-width="1.4"/>
+  <!-- Top: pointing left -->
+  <line x1="590" y1="136" x2="566" y2="136" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <line x1="578" y1="126" x2="578" y2="146" stroke="#334155" stroke-width="1.4"/>
+  <!-- Left: pointing down -->
+  <line x1="532" y1="170" x2="532" y2="194" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <line x1="522" y1="182" x2="542" y2="182" stroke="#334155" stroke-width="1.4"/>
+  <!-- Bottom: pointing right -->
+  <line x1="566" y1="228" x2="590" y2="228" stroke="#c62828" stroke-width="2.2" marker-end="url(#ar-r)"/>
+  <line x1="578" y1="218" x2="578" y2="238" stroke="#334155" stroke-width="1.4"/>
+
+  <text x="664" y="150" font-size="12" fill="#334155" font-weight="600">• 速度分布：v_θ = Ωr（外快内慢）</text>
+  <text x="664" y="172" font-size="12" fill="#475569">• 流体微团（红箭头）公转同时</text>
+  <text x="674" y="190" font-size="12" fill="#c62828" font-weight="600">也在绕自身中心旋转！</text>
+  <text x="664" y="214" font-size="12" fill="#475569">• 粘性剪切天然诱发旋转</text>
+  <text x="674" y="232" font-size="12" fill="#c62828" font-weight="600">⇒ ω = 2Ω ≠ 0（不能用势函数 φ）</text>
+
+  <!-- Sub-panel 3B: Irrotational (Free Vortex) -->
+  <rect x="486" y="260" width="388" height="174" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="502" y="282" font-size="13" font-weight="700" fill="#1a7f37">无旋自由涡 (Free Vortex, ω = 0)：像摩天轮座舱！</text>
+
+  <!-- Circular path -->
+  <circle cx="578" cy="356" r="46" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="578" cy="356" r="3" fill="#334155"/>
+  <!-- Non-rotating crosses at 4 positions (ALWAYS pointing UP like a Ferris wheel cabin!) -->
+  <!-- Right -->
+  <line x1="624" y1="368" x2="624" y2="344" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#ar-g)"/>
+  <line x1="614" y1="356" x2="634" y2="356" stroke="#334155" stroke-width="1.4"/>
+  <!-- Top -->
+  <line x1="578" y1="322" x2="578" y2="298" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#ar-g)"/>
+  <line x1="568" y1="310" x2="588" y2="310" stroke="#334155" stroke-width="1.4"/>
+  <!-- Left -->
+  <line x1="532" y1="368" x2="532" y2="344" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#ar-g)"/>
+  <line x1="522" y1="356" x2="542" y2="356" stroke="#334155" stroke-width="1.4"/>
+  <!-- Bottom -->
+  <line x1="578" y1="414" x2="578" y2="390" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#ar-g)"/>
+  <line x1="568" y1="402" x2="588" y2="402" stroke="#334155" stroke-width="1.4"/>
+
+  <text x="664" y="314" font-size="12" fill="#334155" font-weight="600">• 速度分布：v_θ = k / r（内快外慢）</text>
+  <text x="664" y="336" font-size="12" fill="#475569">• 虽绕圆心公转，但内外剪切刚好</text>
+  <text x="674" y="354" font-size="12" fill="#1a7f37" font-weight="600">抵消自转，绿箭头永远朝上！</text>
+  <text x="664" y="378" font-size="12" fill="#475569">• 处处无旋 (除中心奇点 r=0)：</text>
+  <text x="674" y="396" font-size="12" fill="#1a7f37" font-weight="700">∇×u = 0 ⇒ 可定义速度势 φ = kθ</text>
+  <text x="674" y="418" font-size="11.5" fill="#1d5fa7" font-weight="600">且 Bernoulli 全场处处成立！</text>
+</svg>

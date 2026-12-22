@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="38" y="34" font-size="17" font-weight="600" fill="#1e293b">平板边界层演化：层流 → 湍流转捩 + δ(x) 与 τw(x) 走势</text>
+
+  <!-- Top Panel: Flat Plate Boundary Layer -->
+  <!-- Laminar shaded region -->
+  <path d="M 120 215 Q 290 165 490 150 L 490 215 Z" fill="#dbeafe" opacity="0.8"/>
+  <!-- Turbulent shaded region -->
+  <path d="M 490 150 Q 650 118 850 78 L 850 215 L 490 215 Z" fill="#fee2e2" opacity="0.55"/>
+
+  <!-- Flat plate -->
+  <rect x="120" y="215" width="730" height="8" fill="#334155"/>
+
+  <!-- Incoming uniform flow -->
+  <line x1="55" y1="100" x2="98" y2="100" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="55" y1="135" x2="98" y2="135" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="55" y1="170" x2="98" y2="170" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <line x1="55" y1="205" x2="98" y2="205" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#ar-b)"/>
+  <text x="74" y="86" font-size="14" font-weight="600" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Boundary layer edge curve -->
+  <path d="M 120 215 Q 290 165 490 150" fill="none" stroke="#1d5fa7" stroke-width="2.6" stroke-dasharray="6,4"/>
+  <path d="M 490 150 Q 650 118 850 78" fill="none" stroke="#c62828" stroke-width="2.8" stroke-dasharray="6,4"/>
+
+  <!-- Transition vertical line -->
+  <line x1="490" y1="62" x2="490" y2="245" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="490" y="242" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">转捩点 Re_cr ≈ 5×10⁵</text>
+
+  <!-- Laminar profile -->
+  <line x1="305" y1="168" x2="305" y2="215" stroke="#1d5fa7" stroke-width="1.3"/>
+  <path d="M 305 215 Q 328 190 355 168" fill="none" stroke="#1d5fa7" stroke-width="2.2"/>
+  <line x1="305" y1="172" x2="352" y2="172" stroke="#1d5fa7" stroke-width="1.4" marker-end="url(#ar-b)"/>
+  <line x1="305" y1="190" x2="335" y2="190" stroke="#1d5fa7" stroke-width="1.4" marker-end="url(#ar-b)"/>
+  <line x1="305" y1="205" x2="318" y2="205" stroke="#1d5fa7" stroke-width="1.4" marker-end="url(#ar-b)"/>
+
+  <!-- Turbulent profile (fuller near wall!) -->
+  <line x1="685" y1="110" x2="685" y2="215" stroke="#c62828" stroke-width="1.3"/>
+  <path d="M 685 215 C 715 208, 735 190, 742 110" fill="none" stroke="#c62828" stroke-width="2.4"/>
+  <line x1="685" y1="120" x2="739" y2="120" stroke="#c62828" stroke-width="1.4" marker-end="url(#ar-r)"/>
+  <line x1="685" y1="152" x2="736" y2="152" stroke="#c62828" stroke-width="1.4" marker-end="url(#ar-r)"/>
+  <line x1="685" y1="184" x2="731" y2="184" stroke="#c62828" stroke-width="1.4" marker-end="url(#ar-r)"/>
+  <line x1="685" y1="204" x2="718" y2="204" stroke="#c62828" stroke-width="1.4" marker-end="url(#ar-r)"/>
+
+  <!-- Annotations top -->
+  <text x="305" y="104" font-size="13.5" font-weight="600" fill="#1e293b" text-anchor="middle">外部：无粘区 (u ≈ U，粘性可忽略)</text>
+  <text x="305" y="145" font-size="13" font-weight="600" fill="#1d5fa7" text-anchor="middle">层流边界层：δ ∝ x¹/²（靠分子扩散）</text>
+  <text x="675" y="72" font-size="13" font-weight="600" fill="#c62828" text-anchor="middle">湍流边界层：δ ∝ x⁴/⁵（靠涡团混合，猛增厚！）</text>
+  <text x="762" y="165" font-size="12" fill="#c62828">剖面更饱满</text>
+  <text x="762" y="182" font-size="12" fill="#c62828">近壁梯度极陡</text>
+
+  <!-- Bottom Left: Wall Shear Stress tau_w(x) -->
+  <line x1="80" y1="425" x2="80" y2="280" stroke="#334155" stroke-width="1.8" marker-end="url(#ar-s)"/>
+  <line x1="80" y1="425" x2="470" y2="425" stroke="#334155" stroke-width="1.8" marker-end="url(#ar-s)"/>
+  <text x="58" y="294" font-size="14" font-weight="600" fill="#1e293b">τw</text>
+  <text x="476" y="430" font-size="14" font-weight="600" fill="#1e293b">x</text>
+
+  <!-- Transition line in bottom left -->
+  <line x1="255" y1="285" x2="255" y2="425" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <text x="255" y="444" font-size="12" font-weight="600" fill="#c62828" text-anchor="middle">Re_cr</text>
+
+  <!-- tau_w curve: drops as x^-1/2, jumps up at transition, slowly drops as x^-1/5 -->
+  <path d="M 96 298 Q 145 385 255 398" fill="none" stroke="#1d5fa7" stroke-width="2.6"/>
+  <path d="M 255 398 C 268 398, 275 332, 290 332 Q 370 336 455 348" fill="none" stroke="#c62828" stroke-width="2.8"/>
+
+  <text x="172" y="340" font-size="12.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">层流：τw ∝ x⁻¹/²</text>
+  <text x="172" y="357" font-size="11.5" fill="#64748b" text-anchor="middle">越厚越缓，剪应力下降</text>
+  <text x="368" y="316" font-size="12.5" font-weight="600" fill="#c62828" text-anchor="middle">转捩后 τw 突然跃升！</text>
+  <text x="368" y="370" font-size="11.5" fill="#64748b" text-anchor="middle">湍流：τw ∝ x⁻¹/⁵ (缓慢下降)</text>
+
+  <!-- Bottom Right: Three thicknesses comparison box -->
+  <rect x="520" y="280" width="360" height="158" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="700" y="306" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">三个厚度的大小铁律：δ &gt; δ* &gt; θ</text>
+  <text x="542" y="334" font-size="12.5" fill="#1d5fa7" font-weight="600">• 标准厚度 δ</text>
+  <text x="640" y="334" font-size="12" fill="#475569">：u = 0.99U 的高度 (Blasius: 5/√Re_x)</text>
+  <text x="542" y="362" font-size="12.5" fill="#1a7f37" font-weight="600">• 位移厚度 δ*</text>
+  <text x="640" y="362" font-size="12" fill="#475569">：少掉的“流量”折算厚度 (1.721/√Re_x)</text>
+  <text x="542" y="390" font-size="12.5" fill="#c62828" font-weight="600">• 动量厚度 θ</text>
+  <text x="640" y="390" font-size="12" fill="#475569">：少掉的“动量”折算厚度 (0.664/√Re_x)</text>
+  <text x="700" y="422" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">直觉：平板总摩擦阻力直接正比于 θ ( D = ρbU²θ )</text>
+</svg>

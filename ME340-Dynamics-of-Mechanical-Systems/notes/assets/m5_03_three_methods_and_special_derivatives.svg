@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="390" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="34" y="32" font-size="16.5" font-weight="700" fill="#1e293b">三大线性化方法对比 &amp; final_practice #50–#63 特殊非线性项求导速查</text>
+  <text x="34" y="51" font-size="12" fill="#64748b">Direct Deviation Expansion vs. State-Space Jacobian vs. Lab 7 Local Quadratic Lagrangian + Tricky Terms (x|x|, ẋ³, ẋ|ẋ|)</text>
+
+  <!-- TOP ROW: 3 Methods -->
+  <rect x="28" y="68" width="278" height="148" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="167" y="92" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">方法 A：EOM 直接偏移展开 (最常用!)</text>
+  <text x="42" y="116" font-size="11.5" fill="#1e293b">适用：单个非线性 ODE（HW12 Q4–Q6,</text>
+  <text x="42" y="133" font-size="11.5" fill="#1e293b">final_practice #50–#63）</text>
+  <text x="42" y="156" font-size="11.5" font-weight="700" fill="#1d5fa7">x = x̄ + Δx,  u = ū + δu</text>
+  <text x="42" y="176" font-size="11.5" fill="#334155">逐个对非线性项做一阶 Taylor 展开，</text>
+  <text x="42" y="195" font-size="11.5" fill="#334155">扔掉所有高阶项，再写成 A, B 矩阵！</text>
+
+  <rect x="320" y="68" width="280" height="148" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.4"/>
+  <text x="460" y="92" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">方法 B：状态空间 Jacobian 矩阵法</text>
+  <text x="334" y="116" font-size="11.5" fill="#1e293b">适用：直接给多变量一阶非线性系统</text>
+  <text x="334" y="133" font-size="11.5" fill="#1e293b">ż = f(z, u)（或耦合多自由度系统）</text>
+  <text x="334" y="158" font-size="12" font-weight="700" fill="#166534">A = ∂f/∂z |_(z̄,ū),   B = ∂f/∂u |_(z̄,ū)</text>
+  <text x="334" y="180" font-size="11.5" font-weight="700" fill="#1e293b">⇒ δż = A δz + B δu</text>
+  <text x="334" y="199" font-size="11" fill="#475569">第 i 行 j 列 = ∂fᵢ / ∂zⱼ 代入平衡点！</text>
+
+  <rect x="614" y="68" width="278" height="148" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+  <text x="753" y="92" font-size="13" font-weight="700" fill="#5b21b6" text-anchor="middle">方法 C：Lab 7 二次拉格朗日法 (L_loc)</text>
+  <text x="628" y="116" font-size="11.5" fill="#1e293b">适用：直接给了 L = T − V（如双摆），</text>
+  <text x="628" y="133" font-size="11.5" fill="#1e293b">想省掉先推超长非线性 EOM 再展开！</text>
+  <text x="628" y="156" font-size="11.5" font-weight="700" fill="#5b21b6">把 L 展开保留到「二阶二次项」</text>
+  <text x="628" y="176" font-size="11.5" fill="#334155">(Δq², q̇², Δq·q̇)，如 cosθ ≈ 1 − ½θ²，</text>
+  <text x="628" y="195" font-size="11.5" fill="#334155">再代 Euler-Lagrange 直接出线性 EOM！</text>
+
+  <!-- BOTTOM: High-Frequency Special Nonlinear Terms Table -->
+  <rect x="28" y="232" width="864" height="140" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="48" y="258" font-size="13.5" font-weight="700" fill="#92400e">🔥 final_practice #50–#63 必背 6 条特殊非线性项展开（第 5、6 条巨坑！）</text>
+
+  <!-- Grid of 6 items (2 rows x 3 cols) -->
+  <rect x="46" y="270" width="266" height="42" rx="6" fill="#ffffff" stroke="#fde68a"/>
+  <text x="58" y="295" font-size="12" font-weight="600" fill="#1e293b">① sin(δ) ≈ δ,  cos(δ) ≈ 1 (L_loc 用 1−½δ²)</text>
+
+  <rect x="326" y="270" width="266" height="42" rx="6" fill="#ffffff" stroke="#fde68a"/>
+  <text x="338" y="295" font-size="12" font-weight="600" fill="#1e293b">② sin(π+δ) ≈ −δ,  cos(π/2+δ) ≈ −δ</text>
+
+  <rect x="606" y="270" width="268" height="42" rx="6" fill="#ffffff" stroke="#fde68a"/>
+  <text x="618" y="295" font-size="12" font-weight="600" fill="#1e293b">③ e^(aΔx) ≈ 1 + aΔx,  x³ ≈ x̄³ + 3x̄²Δx</text>
+
+  <rect x="46" y="320" width="266" height="42" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="58" y="345" font-size="12" font-weight="700" fill="#c62828">④ d/dx(x|x|) = 2|x| ⇒ x|x| ≈ x̄|x̄| + 2|x̄|Δx</text>
+
+  <rect x="326" y="320" width="266" height="42" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="338" y="345" font-size="12" font-weight="700" fill="#c62828">⑤ (ẋ)³ 在 ẋ̄=0 处：导数 3ẋ²|_0 = 0 → 消失!</text>
+
+  <rect x="606" y="320" width="268" height="42" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="618" y="345" font-size="12" font-weight="700" fill="#c62828">⑥ ẋ|ẋ| 在 ẋ̄=0 处：导数 2|ẋ||_0 = 0 → 消失!</text>
+</svg>

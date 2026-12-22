@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">Navier-Stokes 三大经典解析解对比：平行平板、Couette 流动、圆管 Poiseuille 流动</text>
+
+  <!-- Panel 1: Parallel Plates (Left) -->
+  <rect x="26" y="54" width="278" height="384" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="165" y="80" font-size="14" font-weight="700" fill="#1d5fa7" text-anchor="middle">1. 固定平行平板间层流</text>
+  <text x="165" y="99" font-size="11.5" fill="#64748b" text-anchor="middle">上下板固定，纯靠压差 Δp 推动</text>
+
+  <!-- Plates -->
+  <rect x="48" y="124" width="234" height="8" fill="#334155"/>
+  <rect x="48" y="252" width="234" height="8" fill="#334155"/>
+  <!-- Centerline -->
+  <line x1="48" y1="192" x2="282" y2="192" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Baseline -->
+  <line x1="115" y1="132" x2="115" y2="252" stroke="#334155" stroke-width="1.4"/>
+  <!-- Parabolic profile -->
+  <path d="M 115 132 Q 245 192 115 252" fill="#dbeafe" fill-opacity="0.7" stroke="#1d5fa7" stroke-width="2.4"/>
+  <!-- Velocity arrows -->
+  <line x1="115" y1="154" x2="156" y2="154" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="115" y1="173" x2="174" y2="173" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="115" y1="192" x2="180" y2="192" stroke="#1d5fa7" stroke-width="2" marker-end="url(#ar-b)"/>
+  <line x1="115" y1="211" x2="174" y2="211" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <line x1="115" y1="230" x2="156" y2="230" stroke="#1d5fa7" stroke-width="1.6" marker-end="url(#ar-b)"/>
+  <!-- Height labels -->
+  <text x="64" y="166" font-size="11.5" fill="#475569">+h</text>
+  <text x="64" y="226" font-size="11.5" fill="#475569">−h</text>
+  <text x="192" y="196" font-size="12" font-weight="700" fill="#1d5fa7">u_max</text>
+
+  <!-- Summary box -->
+  <rect x="42" y="278" width="246" height="144" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="56" y="302" font-size="12" font-weight="700" fill="#1e293b">• 剖面：抛物线 u = (1/2μ)(∂p/∂x)(y²−h²)</text>
+  <text x="56" y="328" font-size="12" font-weight="600" fill="#1d5fa7">• 流量：Q = 2h³Δp / (3μℓ)  ∝ h³</text>
+  <text x="56" y="354" font-size="12" font-weight="600" fill="#1e293b">• 平均速度：V = h²Δp / (3μℓ)</text>
+  <text x="56" y="382" font-size="13" font-weight="700" fill="#c62828">• 峰值/平均：u_max = 1.5 V (3/2 倍)</text>
+  <text x="56" y="408" font-size="11" fill="#64748b">边界条件：u(y = ±h) = 0 (无滑移)</text>
+
+  <!-- Panel 2: Couette Flow (Middle) -->
+  <rect x="318" y="54" width="284" height="384" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="80" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">2. Couette 流动（上板以速度 U 拖动）</text>
+  <text x="460" y="99" font-size="11.5" fill="#64748b" text-anchor="middle">“上板拖拽” + “压力梯度”两种效应叠加！</text>
+
+  <!-- Moving upper plate arrow -->
+  <line x1="435" y1="114" x2="495" y2="114" stroke="#334155" stroke-width="2" marker-end="url(#ar-s)"/>
+  <text x="505" y="118" font-size="12.5" font-weight="700" fill="#334155">U</text>
+
+  <!-- Plates -->
+  <rect x="340" y="124" width="240" height="8" fill="#334155"/>
+  <rect x="340" y="252" width="240" height="8" fill="#334155"/>
+
+  <!-- Reference vertical baseline -->
+  <line x1="436" y1="132" x2="436" y2="252" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Profile A: Delta p = 0 (Linear green) -->
+  <line x1="436" y1="252" x2="508" y2="132" stroke="#1a7f37" stroke-width="2.4"/>
+  <!-- Profile B: Positive pressure drop Delta p+ > 0 (Favorable, bulges right, blue) -->
+  <path d="M 436 252 Q 558 192 508 132" fill="none" stroke="#1d5fa7" stroke-width="2.5"/>
+  <!-- Profile C: Negative pressure drop Delta p- < 0 (Adverse, bulges left & backflow, red) -->
+  <path d="M 436 252 Q 368 216 508 132" fill="none" stroke="#c62828" stroke-width="2.5"/>
+
+  <!-- Endpoint dots -->
+  <circle cx="508" cy="132" r="3.8" fill="#334155"/>
+  <circle cx="436" cy="252" r="3.8" fill="#334155"/>
+
+  <!-- Labels on profiles -->
+  <text x="536" y="196" font-size="11.5" font-weight="700" fill="#1d5fa7">Δp⁺ &gt; 0</text>
+  <text x="536" y="211" font-size="10.5" fill="#1d5fa7">顺压助推</text>
+  <text x="352" y="200" font-size="11.5" font-weight="700" fill="#c62828">Δp⁻ &lt; 0</text>
+  <text x="352" y="215" font-size="10.5" fill="#c62828">逆压可倒流!</text>
+  <text x="484" y="242" font-size="11.5" font-weight="700" fill="#1a7f37">Δp = 0 直线</text>
+
+  <!-- Summary box -->
+  <rect x="334" y="278" width="252" height="144" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="348" y="302" font-size="12" font-weight="700" fill="#1a7f37">• Δp = 0 (纯剪切)：直线剖面</text>
+  <text x="348" y="326" font-size="12" font-weight="700" fill="#1d5fa7">• Δp⁺ &gt; 0 (顺压降)：向右鼓出</text>
+  <text x="358" y="344" font-size="11" fill="#475569">板拖 + 压推同向，流速可超过 U</text>
+  <text x="348" y="368" font-size="12" font-weight="700" fill="#c62828">• Δp⁻ &lt; 0 (逆压)：向左凹陷</text>
+  <text x="358" y="386" font-size="11" fill="#475569">逆压足够强时，近下壁处出现倒流！</text>
+  <text x="348" y="410" font-size="11" fill="#64748b">通解不变，仅上板 BC 改为 u = U</text>
+
+  <!-- Panel 3: Circular Pipe Poiseuille (Right) -->
+  <rect x="616" y="54" width="278" height="384" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="755" y="80" font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">3. 圆管 Poiseuille 层流 (必考!)</text>
+  <text x="755" y="99" font-size="11.5" fill="#64748b" text-anchor="middle">轴对称圆管，极坐标求解 N-S</text>
+
+  <!-- Pipe walls -->
+  <rect x="640" y="124" width="230" height="8" fill="#334155"/>
+  <rect x="640" y="252" width="230" height="8" fill="#334155"/>
+  <!-- Centerline -->
+  <line x1="640" y1="192" x2="870" y2="192" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Pipe inlet ellipse hint -->
+  <ellipse cx="640" cy="192" rx="10" ry="60" fill="none" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Baseline -->
+  <line x1="704" y1="132" x2="704" y2="252" stroke="#334155" stroke-width="1.4"/>
+  <!-- Paraboloid profile (more peaked: u_max = 2V) -->
+  <path d="M 704 132 Q 860 192 704 252" fill="#fee2e2" fill-opacity="0.6" stroke="#c62828" stroke-width="2.5"/>
+  <!-- Velocity arrows -->
+  <line x1="704" y1="154" x2="748" y2="154" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="704" y1="173" x2="772" y2="173" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="704" y1="192" x2="782" y2="192" stroke="#c62828" stroke-width="2.1" marker-end="url(#ar-r)"/>
+  <line x1="704" y1="211" x2="772" y2="211" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <line x1="704" y1="230" x2="748" y2="230" stroke="#c62828" stroke-width="1.6" marker-end="url(#ar-r)"/>
+  <text x="668" y="164" font-size="11.5" fill="#475569">r = R</text>
+  <text x="792" y="196" font-size="12" font-weight="700" fill="#c62828">u_max</text>
+
+  <!-- Summary box -->
+  <rect x="632" y="278" width="246" height="144" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="646" y="302" font-size="12" font-weight="700" fill="#1e293b">• 剖面：v_z = u_max [1 − (r/R)²]</text>
+  <text x="646" y="328" font-size="12.5" font-weight="700" fill="#c62828">• 流量：Q = πR⁴Δp / (8μℓ) ∝ R⁴ !</text>
+  <text x="656" y="346" font-size="11.5" font-weight="700" fill="#c62828">⇒ 半径翻倍 (2R)，流量暴增 16 倍！</text>
+  <text x="646" y="372" font-size="12.5" font-weight="700" fill="#1d5fa7">• 峰值/平均：u_max = 2V (2 倍!)</text>
+  <text x="646" y="398" font-size="11.5" font-weight="700" fill="#1a7f37">• 适用前提：Re = UD/ν &lt; 2100 (层流)</text>
+  <text x="646" y="415" font-size="10.5" fill="#64748b">(出自补充讲义 poiseuille.pdf)</text>
+</svg>

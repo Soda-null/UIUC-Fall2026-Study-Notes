@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="600" fill="#1e293b">流场可视化三线对比 (摆动洒水器 p.3) &amp; 拉格朗日 vs 欧拉视角</text>
+
+  <!-- Left Panel: Three Lines in Oscillating Sprinkler -->
+  <rect x="28" y="52" width="548" height="354" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="302" y="77" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">非稳态经典例子：摆动洒水器 (Oscillating Sprinkler) — 三线互不重合！</text>
+
+  <!-- Sub-card 1: Streamlines -->
+  <rect x="44" y="94" width="166" height="232" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="127" y="116" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">流线 Streamline</text>
+  <text x="127" y="133" font-size="11" fill="#64748b" text-anchor="middle">瞬时速度切线 (理论最常用)</text>
+  <!-- Axes -->
+  <line x1="64" y1="274" x2="190" y2="274" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="127" y1="286" x2="127" y2="150" stroke="#94a3b8" stroke-width="1.2"/>
+  <!-- t1 curve -->
+  <path d="M 127 274 C 82 250, 118 220, 90 164" fill="none" stroke="#1d5fa7" stroke-width="2.4" marker-end="url(#ar-b)"/>
+  <!-- t2 curve -->
+  <path d="M 127 274 C 170 250, 134 220, 160 164" fill="none" stroke="#1d5fa7" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ar-b)"/>
+  <text x="78" y="164" font-size="11.5" font-weight="700" fill="#1d5fa7">t₁</text>
+  <text x="170" y="164" font-size="11.5" font-weight="700" fill="#1d5fa7">t₂</text>
+  <text x="127" y="308" font-size="11.5" fill="#334155" text-anchor="middle">随时间摆动变形</text>
+
+  <!-- Sub-card 2: Streaklines -->
+  <rect x="220" y="94" width="166" height="232" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="303" y="116" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">脉线 Streakline</text>
+  <text x="303" y="133" font-size="11" fill="#64748b" text-anchor="middle">同一喷口出来的全部水滴</text>
+  <!-- Axes + radial fan rays -->
+  <line x1="240" y1="274" x2="366" y2="274" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="303" y1="286" x2="303" y2="150" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="303" y1="274" x2="255" y2="162" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="303" y1="274" x2="278" y2="156" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="303" y1="274" x2="332" y2="156" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="303" y1="274" x2="355" y2="164" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- S-wave streakline -->
+  <path d="M 303 274 C 318 258, 266 238, 282 212 C 296 190, 358 192, 344 166" fill="none" stroke="#c62828" stroke-width="2.6"/>
+  <circle cx="303" cy="274" r="3.5" fill="#c62828"/>
+  <circle cx="282" cy="212" r="3" fill="#c62828"/>
+  <circle cx="344" cy="166" r="3" fill="#c62828"/>
+  <text x="356" y="166" font-size="11.5" font-weight="700" fill="#c62828">t₁</text>
+  <text x="303" y="308" font-size="11.5" fill="#334155" text-anchor="middle">肉眼看到的扭曲水柱</text>
+
+  <!-- Sub-card 3: Pathlines -->
+  <rect x="396" y="94" width="164" height="232" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="478" y="116" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="middle">迹线 Pathline</text>
+  <text x="478" y="133" font-size="11" fill="#64748b" text-anchor="middle">单个水滴的真实轨迹</text>
+  <!-- Axes -->
+  <line x1="414" y1="274" x2="542" y2="274" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="478" y1="286" x2="478" y2="150" stroke="#94a3b8" stroke-width="1.2"/>
+  <!-- Straight rays -->
+  <line x1="478" y1="274" x2="514" y2="162" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#ar-g)"/>
+  <line x1="478" y1="274" x2="538" y2="188" stroke="#1a7f37" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ar-g)"/>
+  <text x="520" y="162" font-size="11.5" font-weight="700" fill="#1a7f37">t₁ 离开</text>
+  <text x="542" y="190" font-size="11.5" font-weight="700" fill="#1a7f37">t₂</text>
+  <text x="478" y="308" font-size="11.5" fill="#334155" text-anchor="middle">离开喷口后直线飞行</text>
+
+  <!-- Steady rule banner -->
+  <rect x="44" y="338" width="516" height="54" rx="8" fill="#ecfdf5" stroke="#86efac" stroke-width="1.3"/>
+  <text x="302" y="360" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">必考铁律：稳态流 (Steady Flow, ∂u/∂t = 0) ⇒ 流线 = 脉线 = 迹线！</text>
+  <text x="302" y="380" font-size="11.5" fill="#334155" text-anchor="middle">非稳态流 (Unsteady Flow) 下三线一般完全不同 (Streamlines ≠ Streaklines ≠ Pathlines)</text>
+
+  <!-- Right Panel: Lagrangian vs Eulerian View -->
+  <rect x="594" y="52" width="298" height="354" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="743" y="77" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">两种观测视角 (Views)</text>
+
+  <!-- Lagrangian box -->
+  <rect x="614" y="96" width="258" height="136" rx="8" fill="#ffffff" stroke="#1d5fa7" stroke-width="1.5"/>
+  <text x="743" y="118" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">拉格朗日视角 (Lagrangian)</text>
+  <path d="M 648 166 Q 715 130 818 168" fill="none" stroke="#1d5fa7" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ar-b)"/>
+  <circle cx="648" cy="166" r="6" fill="#1d5fa7"/>
+  <circle cx="826" cy="171" r="6" fill="#1d5fa7" opacity="0.45"/>
+  <text x="743" y="196" font-size="12" font-weight="600" fill="#1e293b" text-anchor="middle">坐在粒子上跟着跑 (漂流瓶)</text>
+  <text x="743" y="216" font-size="11.5" fill="#475569" text-anchor="middle">追踪 u_A(x(t), y(t), z(t), t) · 对应 System</text>
+
+  <!-- Eulerian box -->
+  <rect x="614" y="250" width="258" height="138" rx="8" fill="#ffffff" stroke="#c62828" stroke-width="1.5"/>
+  <text x="743" y="272" font-size="13.5" font-weight="700" fill="#c62828" text-anchor="middle">欧拉视角 (Eulerian)</text>
+  <!-- Fixed crosshairs -->
+  <line x1="728" y1="312" x2="758" y2="312" stroke="#c62828" stroke-width="2.2"/>
+  <line x1="743" y1="297" x2="743" y2="327" stroke="#c62828" stroke-width="2.2"/>
+  <circle cx="743" cy="312" r="14" fill="none" stroke="#c62828" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <!-- Flow arrows passing through -->
+  <line x1="650" y1="302" x2="695" y2="302" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ar-s)"/>
+  <line x1="790" y1="302" x2="835" y2="302" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ar-s)"/>
+  <line x1="650" y1="322" x2="695" y2="322" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ar-s)"/>
+  <line x1="790" y1="322" x2="835" y2="322" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#ar-s)"/>
+  <text x="743" y="352" font-size="12" font-weight="600" fill="#1e293b" text-anchor="middle">盯住空间固定点不动 (气象站)</text>
+  <text x="743" y="372" font-size="11.5" fill="#475569" text-anchor="middle">观察场 u(x, y, z, t) · 对应 Control Volume</text>
+</svg>

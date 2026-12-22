@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">对角化与矩阵指数的物理直觉：绕道“解耦车道”算 eᴬᵗ</text>
+  <text x="36" y="54" font-size="12.5" fill="#64748b">Intuition of Diagonalization (A = QΛQ⁻¹) &amp; Decoupled Modal Coordinates (z̃ = Q⁻¹z)</text>
+
+  <!-- Left Card: Coupled Physical System -->
+  <rect x="36" y="78" width="290" height="218" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.8"/>
+  <text x="181" y="104" font-size="14.5" font-weight="700" fill="#991b1b" text-anchor="middle">原物理坐标 (Coupled Space)</text>
+  <text x="181" y="124" font-size="13" fill="#7f1d1d" text-anchor="middle">ż = Az + Bu （方程互相牵扯）</text>
+
+  <!-- Coupled nodes z1, z2 -->
+  <rect x="66" y="144" width="84" height="44" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="108" y="171" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">z₁(t) = x</text>
+
+  <rect x="212" y="144" width="84" height="44" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="254" y="171" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">z₂(t) = ẋ</text>
+
+  <!-- Bidirectional coupling arrows -->
+  <path d="M 152 157 Q 181 142 208 157" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <path d="M 210 175 Q 181 190 154 175" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <text x="181" y="143" font-size="11.5" font-weight="600" fill="#c62828" text-anchor="middle">耦合 (Coupled)</text>
+
+  <!-- Bottom note inside Left Card -->
+  <rect x="56" y="210" width="250" height="68" rx="8" fill="#ffffff" stroke="#fecaca" stroke-width="1.2"/>
+  <text x="181" y="232" font-size="12.5" font-weight="600" fill="#991b1b" text-anchor="middle">痛点：没法对元素直接取指数！</text>
+  <text x="181" y="252" font-size="12" fill="#475569" text-anchor="middle">(eᴬᵗ)ᵢⱼ ≠ e^(Aᵢⱼ t)</text>
+  <text x="181" y="269" font-size="11.5" fill="#64748b" text-anchor="middle">必须先“换视角”拆开耦合</text>
+
+  <!-- Middle Transformation Arrows -->
+  <!-- Top arrow: Q^-1 -->
+  <path d="M 336 135 L 520 135" fill="none" stroke="#1d5fa7" stroke-width="2.6" marker-end="url(#arrow-blue)"/>
+  <rect x="358" y="96" width="142" height="32" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="429" y="117" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">① 换元：z̃ = Q⁻¹z</text>
+  <text x="429" y="153" font-size="11.5" fill="#475569" text-anchor="middle">投影到特征向量坐标系</text>
+
+  <!-- Bottom arrow: Q -->
+  <path d="M 520 245 L 336 245" fill="none" stroke="#b45309" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+  <rect x="358" y="254" width="142" height="32" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="429" y="275" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle">③ 还原：z = Qz̃</text>
+  <text x="429" y="234" font-size="11.5" fill="#475569" text-anchor="middle">把独立解拼回物理坐标</text>
+
+  <!-- Right Card: Decoupled Modal Coordinates -->
+  <rect x="530" y="78" width="354" height="218" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.8"/>
+  <text x="707" y="104" font-size="14.5" font-weight="700" fill="#166534" text-anchor="middle">模态解耦坐标 (Decoupled Modal Space)</text>
+  <text x="707" y="124" font-size="13" fill="#14532d" text-anchor="middle">z̃̇ = Λz̃ + (Q⁻¹B)u （各跑各的独立车道！）</text>
+
+  <!-- Lane 1 -->
+  <rect x="550" y="140" width="314" height="58" rx="8" fill="#ffffff" stroke="#22c55e" stroke-width="1.6"/>
+  <text x="564" y="162" font-size="12.5" font-weight="700" fill="#166534">车道 1（慢模态 λ₁）：</text>
+  <text x="564" y="184" font-size="13" fill="#1e293b">z̃̇₁ = λ₁z̃₁ + b̃₁u   ⟹   自由演化：e^(λ₁t)</text>
+
+  <!-- Lane 2 -->
+  <rect x="550" y="212" width="314" height="58" rx="8" fill="#ffffff" stroke="#22c55e" stroke-width="1.6"/>
+  <text x="564" y="234" font-size="12.5" font-weight="700" fill="#166534">车道 2（快模态 λ₂）：</text>
+  <text x="564" y="256" font-size="13" fill="#1e293b">z̃̇₂ = λ₂z̃₂ + b̃₂u   ⟹   自由演化：e^(λ₂t)</text>
+
+  <!-- Divider badge: NO coupling -->
+  <rect x="652" y="198" width="110" height="16" rx="8" fill="#dcfce7"/>
+  <text x="707" y="210" font-size="10.5" font-weight="600" fill="#15803d" text-anchor="middle">✕ 彻底互不干扰</text>
+
+  <!-- Bottom Formula Pipeline Banner -->
+  <rect x="36" y="318" width="848" height="78" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="60" y="346" font-size="14" font-weight="700" fill="#1e293b">三步合体 = 矩阵指数公式（从右往左读！）：</text>
+
+  <!-- Formula pieces highlighted -->
+  <text x="415" y="347" font-size="17" font-weight="700" fill="#1e293b">eᴬᵗ z(0) = </text>
+  <text x="502" y="347" font-size="18" font-weight="700" fill="#b45309">Q</text>
+  <text x="524" y="347" font-size="18" font-weight="700" fill="#1a7f37">e^(Λt)</text>
+  <text x="586" y="347" font-size="18" font-weight="700" fill="#1d5fa7">Q⁻¹ z(0)</text>
+
+  <text x="60" y="376" font-size="12.5" fill="#475569">
+    <tspan fill="#1d5fa7" font-weight="600">① Q⁻¹z(0) = c</tspan>（把初值拆成各模态权重）  →  
+    <tspan fill="#1a7f37" font-weight="600">② e^(Λt)</tspan>（各模态独立乘 e^(λᵢt)）  →  
+    <tspan fill="#b45309" font-weight="600">③ Q</tspan>（拼回物理向量 Σ cᵢ e^(λᵢt) vᵢ）
+  </text>
+</svg>

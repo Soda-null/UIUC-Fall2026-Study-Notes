@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="450" fill="#ffffff"/>
+  <defs>
+    <marker id="c-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="c-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="c-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="c-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="38" y="34" font-size="17" font-weight="600" fill="#1e293b">流动分离 (Flow Separation) 与 阻力危机 (Drag Crisis) 物理机制</text>
+
+  <!-- Top Left: Laminar Separation (Early -> Wide Wake -> High Drag) -->
+  <text x="40" y="68" font-size="14" font-weight="700" fill="#c62828">① 层流边界层：提早分离 → 宽尾流 → 压差阻力大</text>
+  <!-- Wide wake shading -->
+  <path d="M 195 96 L 425 88 L 425 202 L 195 194 Z" fill="#fee2e2" opacity="0.7"/>
+  <!-- Cylinder -->
+  <circle cx="195" cy="145" r="46" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Streamlines separating early (~80 deg) -->
+  <path d="M 65 120 L 135 120 Q 165 92 200 92 L 425 88" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#c-b)"/>
+  <path d="M 65 170 L 135 170 Q 165 198 200 198 L 425 202" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#c-b)"/>
+  <!-- Pressure labels -->
+  <text x="136" y="149" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">p+</text>
+  <text x="195" y="114" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">p− (高速)</text>
+  <!-- Recirculation swirls -->
+  <path d="M 275 125 A 16 14 0 1 1 255 125" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#c-r)"/>
+  <path d="M 275 165 A 16 14 0 1 0 255 165" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#c-r)"/>
+  <text x="348" y="142" font-size="12.5" font-weight="600" fill="#c62828" text-anchor="middle">宽低压尾流区</text>
+  <text x="348" y="160" font-size="11.5" fill="#c62828" text-anchor="middle">(wide wake → 大阻力)</text>
+  <!-- Separation point dot -->
+  <circle cx="195" cy="99" r="4.5" fill="#c62828"/>
+  <text x="204" y="88" font-size="11.5" font-weight="600" fill="#c62828">提早分离 (~80°)</text>
+
+  <!-- Top Right: Turbulent Separation (Delayed -> Narrow Wake -> Low Drag!) -->
+  <text x="495" y="68" font-size="14" font-weight="700" fill="#1a7f37">② 湍流边界层：延迟分离 → 窄尾流 → 阻力骤降！</text>
+  <!-- Narrow wake shading -->
+  <path d="M 678 118 L 875 112 L 875 178 L 678 172 Z" fill="#dcfce7" opacity="0.75"/>
+  <!-- Cylinder -->
+  <circle cx="645" cy="145" r="46" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Streamlines staying attached longer (~120 deg) -->
+  <path d="M 515 120 L 585 120 Q 615 90 652 94 Q 682 100 688 116 L 875 112" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#c-b)"/>
+  <path d="M 515 170 L 585 170 Q 615 200 652 196 Q 682 190 688 174 L 875 178" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#c-b)"/>
+  <!-- Separation point dot delayed -->
+  <circle cx="681" cy="116" r="4.5" fill="#1a7f37"/>
+  <text x="720" y="96" font-size="11.5" font-weight="600" fill="#1a7f37">延迟分离 (~120°)</text>
+  <text x="788" y="142" font-size="12.5" font-weight="600" fill="#1a7f37" text-anchor="middle">窄尾流区</text>
+  <text x="788" y="160" font-size="11.5" fill="#1a7f37" text-anchor="middle">(narrow wake → 低阻力!)</text>
+  <text x="645" y="212" font-size="12" fill="#475569" text-anchor="middle">原因：湍流近壁动量更足，更能抵抗逆压梯度！</text>
+
+  <!-- Bottom Panel: Drag Crisis Curve C_D vs log(Re) -->
+  <line x1="85" y1="415" x2="85" y2="255" stroke="#334155" stroke-width="2" marker-end="url(#c-s)"/>
+  <line x1="85" y1="415" x2="865" y2="415" stroke="#334155" stroke-width="2" marker-end="url(#c-s)"/>
+  <text x="58" y="270" font-size="14" font-weight="700" fill="#1e293b">C_D</text>
+  <text x="845" y="438" font-size="13.5" font-weight="600" fill="#1e293b">log(Re)</text>
+
+  <!-- Ticks -->
+  <text x="180" y="434" font-size="12" fill="#475569" text-anchor="middle">10¹</text>
+  <text x="290" y="434" font-size="12" fill="#475569" text-anchor="middle">10²</text>
+  <text x="410" y="434" font-size="12" fill="#475569" text-anchor="middle">10⁴</text>
+  <text x="530" y="434" font-size="12" fill="#475569" text-anchor="middle">10⁵</text>
+  <text x="660" y="434" font-size="12" font-weight="700" fill="#c62828" text-anchor="middle">10⁶</text>
+  <text x="790" y="434" font-size="12" fill="#475569" text-anchor="middle">10⁷</text>
+
+  <!-- Smooth sphere/cylinder C_D curve -->
+  <path d="M 105 270 Q 175 318 290 326 Q 430 330 560 324 C 605 322, 625 388, 660 388 Q 730 382 825 352" fill="none" stroke="#1d5fa7" stroke-width="3"/>
+
+  <!-- Rough (Golf ball) shifted left curve -->
+  <path d="M 465 326 C 505 324, 520 384, 555 384 Q 610 380 680 356" fill="none" stroke="#1a7f37" stroke-width="2.6" stroke-dasharray="6,4"/>
+
+  <!-- Shift arrow -->
+  <line x1="608" y1="358" x2="546" y2="358" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#c-g)"/>
+
+  <!-- Annotations on curve -->
+  <text x="155" y="276" font-size="11.5" fill="#475569">极低 Re：无分离</text>
+  <text x="290" y="308" font-size="11.5" fill="#475569" text-anchor="middle">卡门涡街 (Karman vortex street)</text>
+  <text x="470" y="294" font-size="12" font-weight="600" fill="#1a7f37" text-anchor="middle">高尔夫球凹坑 (Dimples)</text>
+  <text x="470" y="310" font-size="11.5" fill="#1a7f37" text-anchor="middle">粗糙度提前触发湍流 → 阻力危机左移！</text>
+
+  <circle cx="660" cy="388" r="5" fill="#c62828"/>
+  <text x="665" y="407" font-size="12.5" font-weight="700" fill="#c62828">阻力危机 Drag Crisis (光滑球)</text>
+</svg>

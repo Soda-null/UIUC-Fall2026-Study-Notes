@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="l-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="l-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="l-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="l-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Stall Curve -->
+  <text x="38" y="34" font-size="16" font-weight="600" fill="#1e293b">1. 迎角 α 与 失速 (Stall)</text>
+
+  <!-- Axes -->
+  <line x1="75" y1="340" x2="75" y2="68" stroke="#334155" stroke-width="2" marker-end="url(#l-s)"/>
+  <line x1="60" y1="310" x2="415" y2="310" stroke="#334155" stroke-width="2" marker-end="url(#l-s)"/>
+  <text x="48" y="84" font-size="13.5" font-weight="700" fill="#1e293b">C_L/C_D</text>
+  <text x="405" y="332" font-size="14" font-weight="600" fill="#1e293b">α (迎角)</text>
+
+  <!-- Stall curve -->
+  <path d="M 75 310 Q 170 205 245 108 C 268 82, 285 95, 305 235" fill="none" stroke="#1d5fa7" stroke-width="3"/>
+  <!-- Peak marker -->
+  <line x1="262" y1="95" x2="262" y2="310" stroke="#c62828" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="262" cy="95" r="5" fill="#c62828"/>
+
+  <!-- Annotations left -->
+  <text x="150" y="195" font-size="12.5" font-weight="600" fill="#1a7f37" text-anchor="middle">迎角增大</text>
+  <text x="150" y="213" font-size="11.5" fill="#1a7f37" text-anchor="middle">打破对称 → 升力增大</text>
+
+  <text x="342" y="112" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">失速 (STALL!)</text>
+  <text x="342" y="132" font-size="11.5" fill="#c62828" text-anchor="middle">上翼面逆压太强</text>
+  <text x="342" y="149" font-size="11.5" fill="#c62828" text-anchor="middle">→ 灾难性分离</text>
+  <text x="342" y="166" font-size="11.5" fill="#c62828" text-anchor="middle">→ 升力暴跌！</text>
+  <text x="262" y="328" font-size="12" font-weight="600" fill="#c62828" text-anchor="middle">临界迎角 α_cr</text>
+
+  <!-- Symmetry rule box -->
+  <rect x="45" y="352" width="375" height="50" rx="8" fill="#eff6ff" stroke="#1d5fa7" stroke-width="1.3"/>
+  <text x="232" y="373" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">铁律：SYMMETRY = NO LIFT</text>
+  <text x="232" y="392" font-size="11.5" fill="#334155" text-anchor="middle">想有升力：要么机翼本身上下不对称，要么抬起迎角 α</text>
+
+  <!-- Divider -->
+  <line x1="450" y1="20" x2="450" y2="405" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Right Panel: Magnus Effect & Kutta-Joukowski -->
+  <text x="478" y="34" font-size="16" font-weight="600" fill="#1e293b">2. 环量 Γ 与 马格努斯效应 (Magnus Effect)</text>
+
+  <!-- Incoming flow arrows -->
+  <line x1="485" y1="150" x2="530" y2="150" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#l-b)"/>
+  <line x1="485" y1="190" x2="530" y2="190" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#l-b)"/>
+  <line x1="485" y1="230" x2="530" y2="230" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#l-b)"/>
+  <text x="506" y="136" font-size="13.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">来流 U</text>
+
+  <!-- Spinning cylinder -->
+  <circle cx="675" cy="190" r="46" fill="#dbeafe" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Clockwise spin arrow inside cylinder -->
+  <path d="M 652 175 A 26 26 0 0 1 698 175" fill="none" stroke="#c62828" stroke-width="2.4" marker-end="url(#l-r)"/>
+  <text x="675" y="198" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">顺时针自转 ω</text>
+  <text x="675" y="215" font-size="11.5" fill="#c62828" text-anchor="middle">(环量 Γ &lt; 0)</text>
+
+  <!-- Streamlines deflected downward, crowded on top -->
+  <path d="M 545 142 Q 620 112 675 112 Q 735 112 835 162" fill="none" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#l-b)"/>
+  <path d="M 545 162 Q 625 128 675 128 Q 730 128 835 182" fill="none" stroke="#1d5fa7" stroke-width="2.2" marker-end="url(#l-b)"/>
+  <path d="M 545 232 Q 635 256 675 256 Q 735 256 835 245" fill="none" stroke="#1d5fa7" stroke-width="2" marker-end="url(#l-b)"/>
+
+  <!-- Lift arrow pointing UP -->
+  <line x1="675" y1="108" x2="675" y2="56" stroke="#1a7f37" stroke-width="3.2" marker-end="url(#l-g)"/>
+  <text x="688" y="75" font-size="14" font-weight="700" fill="#1a7f37">升力 L = −ρUΓ (向上!)</text>
+
+  <!-- Speed/Pressure explanation -->
+  <text x="795" y="114" font-size="12" font-weight="600" fill="#1d5fa7" text-anchor="middle">上方：同向叠加</text>
+  <text x="795" y="131" font-size="12" fill="#1d5fa7" text-anchor="middle">流速更快 → 压强更低</text>
+
+  <text x="795" y="274" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">下方：反向抵消</text>
+  <text x="795" y="291" font-size="12" fill="#475569" text-anchor="middle">流速更慢 → 压强更高</text>
+
+  <!-- Bottom formula box -->
+  <rect x="478" y="325" width="405" height="77" rx="8" fill="#ecfdf5" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="680" y="349" font-size="13.5" font-weight="700" fill="#166534" text-anchor="middle">Kutta-Joukowski 升力定理（2D 稳态无粘流）</text>
+  <text x="680" y="372" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">D = 0 ,   L = −ρ U Γ   （机翼：Γ = −π U L sinα）</text>
+  <text x="680" y="392" font-size="11.5" fill="#475569" text-anchor="middle">无粘势流加上环量 Γ = ∮ u·dx，才修正后缘流动并算出升力！</text>
+</svg>

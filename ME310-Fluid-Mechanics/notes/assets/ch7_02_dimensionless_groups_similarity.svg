@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">常见无量纲数（力的比值速查）与 模型/原型相似律 (Modeling &amp; Similarity)</text>
+
+  <!-- Left Panel: 6 Classic Dimensionless Groups (Force Ratios) -->
+  <rect x="28" y="54" width="540" height="394" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="46" y="80" font-size="14" font-weight="700" fill="#1d5fa7">1. 流体力学 6 大高频无量纲数 = 两种物理力的拔河比值</text>
+
+  <!-- Table Header -->
+  <rect x="44" y="94" width="508" height="28" rx="5" fill="#1e293b"/>
+  <text x="108" y="113" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">无量纲数</text>
+  <text x="234" y="113" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">公式</text>
+  <text x="364" y="113" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">物理力比值</text>
+  <text x="492" y="113" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">典型考题场景</text>
+
+  <!-- Row 1: Re -->
+  <rect x="44" y="126" width="508" height="46" rx="4" fill="#dbeafe"/>
+  <text x="108" y="146" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">Reynolds (Re)</text>
+  <text x="108" y="163" font-size="10.5" fill="#475569" text-anchor="middle">雷诺数 (最常考!)</text>
+  <text x="234" y="153" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">ρUL / μ = UL / ν</text>
+  <text x="364" y="153" font-size="12" font-weight="700" fill="#1d5fa7" text-anchor="middle">惯性力 / 粘性力</text>
+  <text x="492" y="153" font-size="11.5" fill="#334155" text-anchor="middle">管流、风洞、边界层</text>
+
+  <!-- Row 2: Fr -->
+  <rect x="44" y="176" width="508" height="46" rx="4" fill="#ffffff"/>
+  <text x="108" y="196" font-size="12.5" font-weight="700" fill="#1a7f37" text-anchor="middle">Froude (Fr)</text>
+  <text x="108" y="213" font-size="10.5" fill="#475569" text-anchor="middle">弗劳德数</text>
+  <text x="234" y="203" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">U / √(gL)</text>
+  <text x="364" y="203" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">惯性力 / 重力</text>
+  <text x="492" y="203" font-size="11.5" fill="#334155" text-anchor="middle">自由液面、轮船、水坝</text>
+
+  <!-- Row 3: Eu -->
+  <rect x="44" y="226" width="508" height="46" rx="4" fill="#f1f5f9"/>
+  <text x="108" y="246" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Euler (Eu)</text>
+  <text x="108" y="263" font-size="10.5" fill="#475569" text-anchor="middle">欧拉数 / 压力系数</text>
+  <text x="234" y="253" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Δp / (ρU²)</text>
+  <text x="364" y="253" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">压力 / 惯性力</text>
+  <text x="492" y="253" font-size="11.5" fill="#334155" text-anchor="middle">管路压降、阀门、空化</text>
+
+  <!-- Row 4: Ma -->
+  <rect x="44" y="276" width="508" height="46" rx="4" fill="#ffffff"/>
+  <text x="108" y="296" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">Mach (Ma)</text>
+  <text x="108" y="313" font-size="10.5" fill="#475569" text-anchor="middle">马赫数</text>
+  <text x="234" y="303" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">U / c (音速)</text>
+  <text x="364" y="303" font-size="12" font-weight="700" fill="#c62828" text-anchor="middle">惯性力 / 可压缩力</text>
+  <text x="492" y="303" font-size="11.5" fill="#334155" text-anchor="middle">高速飞机 (Ma &gt; 0.3)</text>
+
+  <!-- Row 5: St -->
+  <rect x="44" y="326" width="508" height="46" rx="4" fill="#f1f5f9"/>
+  <text x="108" y="346" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">Strouhal (St)</text>
+  <text x="108" y="363" font-size="10.5" fill="#475569" text-anchor="middle">斯特劳哈尔数</text>
+  <text x="234" y="353" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">fL / U (或 fA/U)</text>
+  <text x="364" y="353" font-size="12" font-weight="700" fill="#1d5fa7" text-anchor="middle">非定常振荡 / 惯性</text>
+  <text x="492" y="353" font-size="11.5" fill="#334155" text-anchor="middle">涡脱落、鱼游摆尾</text>
+
+  <!-- Row 6: We -->
+  <rect x="44" y="376" width="508" height="46" rx="4" fill="#ffffff"/>
+  <text x="108" y="396" font-size="12.5" font-weight="700" fill="#1a7f37" text-anchor="middle">Weber (We)</text>
+  <text x="108" y="413" font-size="10.5" fill="#475569" text-anchor="middle">韦伯数</text>
+  <text x="234" y="403" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">ρU²L / σ</text>
+  <text x="364" y="403" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">惯性力 / 表面张力</text>
+  <text x="492" y="403" font-size="11.5" fill="#334155" text-anchor="middle">液滴雾化、毛细波</text>
+
+  <!-- Right Panel: Model vs Prototype Similarity -->
+  <rect x="584" y="54" width="308" height="394" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="602" y="80" font-size="14" font-weight="700" fill="#c62828">2. 模型实验与相似律 (Similarity)</text>
+
+  <!-- Small Model Box -->
+  <rect x="604" y="102" width="110" height="72" rx="8" fill="#dbeafe" stroke="#1d5fa7" stroke-width="1.6"/>
+  <text x="659" y="126" font-size="12.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">缩比模型 (m)</text>
+  <text x="659" y="146" font-size="11" fill="#334155" text-anchor="middle">尺小、便宜、易测</text>
+  <text x="659" y="164" font-size="11" fill="#475569" text-anchor="middle">L_m, U_m, ρ_m, μ_m</text>
+
+  <!-- Double Arrow -->
+  <line x1="718" y1="138" x2="758" y2="138" stroke="#1a7f37" stroke-width="2.2" marker-start="url(#ar-g)" marker-end="url(#ar-g)"/>
+  <text x="738" y="128" font-size="11" font-weight="700" fill="#1a7f37" text-anchor="middle">Π 相等</text>
+
+  <!-- Large Prototype Box -->
+  <rect x="762" y="96" width="112" height="84" rx="8" fill="#fee2e2" stroke="#c62828" stroke-width="1.6"/>
+  <text x="818" y="122" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="middle">真实原型 (p)</text>
+  <text x="818" y="142" font-size="11" fill="#334155" text-anchor="middle">飞机、轮船、水坝</text>
+  <text x="818" y="160" font-size="11" fill="#475569" text-anchor="middle">L_p, U_p, ρ_p, μ_p</text>
+
+  <!-- Core Similarity Equation -->
+  <rect x="602" y="196" width="272" height="62" rx="8" fill="#dcfce7" stroke="#1a7f37" stroke-width="1.6"/>
+  <text x="738" y="218" font-size="12.5" font-weight="700" fill="#1a7f37" text-anchor="middle">完全相似黄金法则</text>
+  <text x="738" y="242" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">所有独立 Π_i,m = Π_i,p  ⇒  Π_1,m = Π_1,p</text>
+
+  <!-- 3 Levels of Similarity -->
+  <rect x="602" y="272" width="272" height="160" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="616" y="295" font-size="12.5" font-weight="700" fill="#1e293b">相似三层级 (考场概念题常问!)：</text>
+  <text x="616" y="319" font-size="11.5" font-weight="700" fill="#1d5fa7">① 几何相似 (Geometric)</text>
+  <text x="626" y="336" font-size="11" fill="#475569">长宽比、粗糙度比 ε/D 全部等比例缩放</text>
+  <text x="616" y="358" font-size="11.5" font-weight="700" fill="#1a7f37">② 运动学相似 (Kinematic)</text>
+  <text x="626" y="375" font-size="11" fill="#475569">对应点速度方向相同、流线形状相似</text>
+  <text x="616" y="397" font-size="11.5" font-weight="700" fill="#c62828">③ 动力学相似 (Dynamic — 最强!)</text>
+  <text x="626" y="414" font-size="11" fill="#475569">对应力比值相等 (Re_m=Re_p, Fr_m=Fr_p…)</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="370" fill="#ffffff"/>
+  <defs>
+    <marker id="a-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="a-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="a-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Total Head H(x) -->
+  <text x="38" y="34" font-size="16" font-weight="600" fill="#1e293b">1. 总水头线 H(x)：沿程斜降 + 局部台阶骤降</text>
+
+  <!-- Axes -->
+  <line x1="70" y1="320" x2="70" y2="65" stroke="#334155" stroke-width="2" marker-end="url(#a-s)"/>
+  <line x1="70" y1="320" x2="480" y2="320" stroke="#334155" stroke-width="2" marker-end="url(#a-s)"/>
+  <text x="52" y="78" font-size="14" font-weight="600" fill="#1e293b" font-style="italic">H</text>
+  <text x="420" y="345" font-size="12.5" fill="#475569">沿管路距离 x</text>
+
+  <!-- Fitting vertical guide lines -->
+  <line x1="165" y1="75" x2="165" y2="320" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="255" y1="75" x2="255" y2="320" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="355" y1="75" x2="355" y2="320" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="5,4"/>
+
+  <text x="165" y="338" font-size="11.5" fill="#64748b" text-anchor="middle">弯头1</text>
+  <text x="255" y="338" font-size="11.5" fill="#64748b" text-anchor="middle">弯头2</text>
+  <text x="355" y="338" font-size="11.5" fill="#64748b" text-anchor="middle">阀门</text>
+
+  <!-- No losses horizontal line -->
+  <line x1="70" y1="275" x2="455" y2="275" stroke="#1d5fa7" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <text x="265" y="297" font-size="12.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">无损失：总水头 H 恒定（水平线）</text>
+
+  <!-- With losses stepped-sloped line -->
+  <polyline points="70,95 165,120 165,152 255,176 255,205 355,230 355,260 455,275" fill="none" stroke="#c62828" stroke-width="2.8"/>
+
+  <!-- Callouts for slope and step -->
+  <text x="115" y="92" font-size="12" font-weight="600" fill="#c62828" text-anchor="middle">直管斜降</text>
+  <text x="115" y="108" font-size="11" fill="#64748b" text-anchor="middle">Major loss</text>
+
+  <text x="172" y="140" font-size="12" font-weight="600" fill="#c62828">← 竖直台阶骤降</text>
+  <text x="184" y="156" font-size="11" fill="#64748b">Minor loss (K·V²/2g)</text>
+
+  <!-- Divider -->
+  <line x1="505" y1="20" x2="505" y2="355" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Right Panel: 90 deg bend with vs without guide vanes -->
+  <text x="530" y="34" font-size="16" font-weight="600" fill="#1e293b">2. 局部损失机制：分离回流 vs 导流叶片</text>
+
+  <!-- Bend A: Without guide vanes -->
+  <text x="615" y="66" font-size="13" font-weight="600" fill="#c62828" text-anchor="middle">(a) 无导流叶片：K_L ≈ 1.1</text>
+  <!-- Outer wall -->
+  <polyline points="540,85 660,85 660,245" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Inner wall -->
+  <polyline points="540,145 600,145 600,245" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Separated recirculation bubble -->
+  <path d="M 600 145 Q 632 175 600 225 Z" fill="#fee2e2" stroke="#c62828" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="615" y="190" font-size="11" font-weight="600" fill="#c62828" text-anchor="middle">分离</text>
+  <text x="615" y="204" font-size="11" font-weight="600" fill="#c62828" text-anchor="middle">回流</text>
+  <!-- Streamlines -->
+  <path d="M 550 103 L 642 103 Q 648 103 648 115 L 648 235" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#a-b)"/>
+  <path d="M 550 124 L 620 124 Q 634 126 634 155 L 634 235" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#a-b)"/>
+
+  <!-- Bend B: With guide vanes -->
+  <text x="805" y="66" font-size="13" font-weight="600" fill="#1a7f37" text-anchor="middle">(b) 加导流叶片：K_L ≈ 0.2</text>
+  <!-- Outer wall -->
+  <polyline points="730,85 850,85 850,245" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Inner wall -->
+  <polyline points="730,145 790,145 790,245" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+  <!-- Guide vanes (green arcs) -->
+  <path d="M 800 135 Q 815 135 815 150" fill="none" stroke="#1a7f37" stroke-width="2.8"/>
+  <path d="M 812 115 Q 832 115 832 135" fill="none" stroke="#1a7f37" stroke-width="2.8"/>
+  <path d="M 824 98 Q 844 98 844 118" fill="none" stroke="#1a7f37" stroke-width="2.8"/>
+  <!-- Smooth streamlines -->
+  <path d="M 740 103 L 826 103 Q 842 103 842 120 L 842 235" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#a-b)"/>
+  <path d="M 740 122 L 812 122 Q 824 122 824 136 L 824 235" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#a-b)"/>
+  <path d="M 740 138 L 796 138 Q 805 138 805 150 L 805 235" fill="none" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#a-b)"/>
+
+  <!-- Bottom takeaway -->
+  <rect x="530" y="272" width="355" height="66" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="707" y="295" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="middle">核心结论：局部损失本质上是几何突变引起的分离耗散</text>
+  <text x="707" y="317" font-size="12" fill="#475569" text-anchor="middle">导流叶片 (guide vanes) 消除回流区 → K_L 暴降 80%+！</text>
+</svg>

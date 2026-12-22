@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="34" y="32" font-size="16.5" font-weight="700" fill="#1e293b">齿轮拆分受力图 (Split FBD)：为什么两个力方向相反，力矩却都是负号 (−F_c R)？</text>
+  <text x="34" y="51" font-size="12" fill="#64748b">Both Gears Define Clockwise (+CW) as Positive → Action-Reaction Forces at 3 o'clock &amp; 9 o'clock BOTH Produce CCW (−) Torque!</text>
+
+  <!-- LEFT BOX: Gear 1 FBD -->
+  <rect x="28" y="68" width="404" height="218" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="230" y="92" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">Gear 1 单独受力图（规定顺时针 +θ₁ 为正）</text>
+
+  <!-- Gear 1 circle -->
+  <circle cx="176" cy="182" r="56" fill="#ffffff" stroke="#1d5fa7" stroke-width="2.4"/>
+  <circle cx="176" cy="182" r="4" fill="#1e293b"/>
+  <text x="176" y="187" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">J₁, R₁</text>
+  <!-- Positive CW arrow -->
+  <path d="M 148 144 A 46 46 0 0 1 206 146" fill="none" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#arrow-green)"/>
+  <text x="176" y="122" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">顺时针 +θ₁, τ₁ (+)</text>
+
+  <!-- Contact point at 3 o'clock (232, 182): UPWARD force Fc -->
+  <circle cx="232" cy="182" r="5" fill="#c62828"/>
+  <line x1="232" y1="182" x2="232" y2="120" stroke="#c62828" stroke-width="2.8" marker-end="url(#arrow-red)"/>
+  <text x="244" y="144" font-size="12.5" font-weight="700" fill="#c62828">F_c (向上 ↑)</text>
+  <text x="244" y="164" font-size="11" fill="#991b1b">Gear 2 顶住 Gear 1</text>
+  <text x="244" y="183" font-size="11" fill="#991b1b">在 3 点钟方向往上推</text>
+  <text x="244" y="202" font-size="11.5" font-weight="700" fill="#c62828">⇒ 产生逆时针力矩！</text>
+  <text x="244" y="222" font-size="12" font-weight="700" fill="#c62828">⇒ 力矩 = −F_c R₁</text>
+
+  <!-- Gear 1 Equation -->
+  <rect x="44" y="244" width="372" height="32" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="230" y="265" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">J₁θ̈₁ = τ₁ − F_c R₁   ⇒   (J₁/R₁)θ̈₁ − τ₁/R₁ = −F_c</text>
+
+  <!-- Middle Newton 3rd Law Divider -->
+  <line x1="460" y1="90" x2="460" y2="270" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <rect x="434" y="156" width="52" height="46" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="460" y="175" font-size="10.5" font-weight="700" fill="#c62828" text-anchor="middle">牛顿</text>
+  <text x="460" y="191" font-size="10.5" font-weight="700" fill="#c62828" text-anchor="middle">第三定律</text>
+
+  <!-- RIGHT BOX: Gear 2 FBD -->
+  <rect x="488" y="68" width="404" height="218" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="690" y="92" font-size="13.5" font-weight="700" fill="#166534" text-anchor="middle">Gear 2 单独受力图（同样规定顺时针 +θ₂ 为正）</text>
+
+  <!-- Gear 2 circle -->
+  <circle cx="718" cy="182" r="56" fill="#ffffff" stroke="#166534" stroke-width="2.4"/>
+  <circle cx="718" cy="182" r="4" fill="#1e293b"/>
+  <text x="718" y="187" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">J₂, R₂</text>
+  <!-- Positive CW arrow -->
+  <path d="M 690 144 A 46 46 0 0 1 748 146" fill="none" stroke="#1a7f37" stroke-width="2.2" marker-end="url(#arrow-green)"/>
+  <text x="718" y="122" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">顺时针 +θ₂ (+)</text>
+
+  <!-- Contact point at 9 o'clock (662, 182): DOWNWARD force Fc -->
+  <circle cx="662" cy="182" r="5" fill="#c62828"/>
+  <line x1="662" y1="182" x2="662" y2="236" stroke="#c62828" stroke-width="2.8" marker-end="url(#arrow-red)"/>
+  <text x="502" y="144" font-size="12.5" font-weight="700" fill="#c62828">F_c (向下 ↓)</text>
+  <text x="502" y="164" font-size="11" fill="#991b1b">Gear 1 压着 Gear 2</text>
+  <text x="502" y="183" font-size="11" fill="#991b1b">在 9 点钟方向往下压</text>
+  <text x="502" y="202" font-size="11.5" font-weight="700" fill="#c62828">⇒ 同样产生逆时针力矩！</text>
+  <text x="502" y="222" font-size="12" font-weight="700" fill="#c62828">⇒ 力矩 = −F_c R₂</text>
+  <!-- b2, k2 resisting torque note -->
+  <text x="826" y="176" font-size="11" fill="#475569" text-anchor="middle">接地阻尼弹簧</text>
+  <text x="826" y="194" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">−b₂θ̇₂ − k₂θ₂</text>
+
+  <!-- Gear 2 Equation -->
+  <rect x="504" y="244" width="372" height="32" rx="6" fill="#ffffff" stroke="#86efac"/>
+  <text x="690" y="265" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">J₂θ̈₂ = −b₂θ̇₂ − k₂θ₂ − F_c R₂ ⇒ (J₂θ̈₂+b₂θ̇₂+k₂θ₂)/R₂ = −F_c</text>
+
+  <!-- BOTTOM: Step-by-step Elimination Flow -->
+  <rect x="28" y="302" width="864" height="110" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="48" y="327" font-size="13.5" font-weight="700" fill="#92400e">✨ 最后 3 行消元变魔术（看负号是怎么正负相抵的！）：</text>
+  <text x="48" y="352" font-size="12" fill="#1e293b">① 两边都等于 −F_c，直接令它们相等消掉 F_c：   (J₁/R₁)θ̈₁ − τ₁/R₁  =  (J₂/R₂)θ̈₂ + (b₂/R₂)θ̇₂ + (k₂/R₂)θ₂</text>
+  <text x="48" y="376" font-size="12" fill="#1d5fa7" font-weight="600">② 代入约束 θ₂ = −(R₁/R₂)θ₁（右边全体变负号！）再移到左边（负负变正号！）：</text>
+  <text x="48" y="400" font-size="12.5" font-weight="700" fill="#166534">③ 两边同乘 R₁ 立刻得最终公式：  [J₁ + J₂(R₁/R₂)²] θ̈₁ + [b₂(R₁/R₂)²] θ̇₁ + [k₂(R₁/R₂)²] θ₁ = τ₁  ✓</text>
+</svg>

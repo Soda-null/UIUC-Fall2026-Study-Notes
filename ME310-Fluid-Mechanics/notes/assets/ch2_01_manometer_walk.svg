@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="410" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="600" fill="#1e293b">测压计“跳点法” (U-Tube Manometer) 与倾斜管灵敏度放大原理</text>
+
+  <!-- ==================== LEFT PANEL: U-tube Manometer ==================== -->
+  <rect x="28" y="52" width="484" height="338" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="270" y="78" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">1. U 型测压计：从 A 走到 B（下加 +γh，上减 -γh）</text>
+
+  <!-- Tank A -->
+  <rect x="52" y="182" width="76" height="52" rx="8" fill="#dbeafe" stroke="#1d5fa7" stroke-width="2.2"/>
+  <circle cx="90" cy="208" r="3.5" fill="#1d5fa7"/>
+  <text x="90" y="200" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">A</text>
+  <text x="90" y="226" font-size="11.5" fill="#1e40af" text-anchor="middle">流体 γ₁</text>
+
+  <!-- Tank B -->
+  <rect x="412" y="92" width="76" height="52" rx="8" fill="#dcfce7" stroke="#1a7f37" stroke-width="2.2"/>
+  <circle cx="450" cy="118" r="3.5" fill="#1a7f37"/>
+  <text x="450" y="110" font-size="13.5" font-weight="700" fill="#1a7f37" text-anchor="middle">B</text>
+  <text x="450" y="136" font-size="11.5" fill="#166534" text-anchor="middle">流体 γ₃</text>
+
+  <!-- U-tube fluid fill segments -->
+  <!-- Fluid 1: Tank A -> (1) -> (2) -->
+  <path d="M 128 200 L 200 200 L 200 278 L 184 278 L 184 216 L 128 216 Z" fill="#dbeafe"/>
+  <!-- Fluid 2 (Manometer heavy fluid): (2) -> bottom -> (3) -> (4) -->
+  <path d="M 184 278 L 184 318 Q 184 334 200 334 L 314 334 Q 330 334 330 318 L 330 176 L 314 176 L 314 316 Q 314 318 312 318 L 202 318 Q 200 318 200 316 L 200 278 Z" fill="#fca5a5"/>
+  <!-- Fluid 3: (4) -> (5) -> Tank B -->
+  <path d="M 314 176 L 314 110 L 412 110 L 412 126 L 330 126 L 330 176 Z" fill="#dcfce7"/>
+
+  <!-- U-tube walls -->
+  <path d="M 128 200 L 200 200 L 200 316 Q 200 318 202 318 L 312 318 Q 314 318 314 316 L 314 110 L 412 110" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M 128 216 L 184 216 L 184 318 Q 184 334 200 334 L 314 334 Q 330 334 330 318 L 330 126 L 412 126" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Interfaces -->
+  <line x1="184" y1="278" x2="200" y2="278" stroke="#c62828" stroke-width="2.2"/>
+  <line x1="314" y1="176" x2="330" y2="176" stroke="#c62828" stroke-width="2.2"/>
+
+  <!-- Equal-pressure horizontal jump line (2) = (3) -->
+  <line x1="168" y1="278" x2="346" y2="278" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="257" y="271" font-size="12" font-weight="700" fill="#c62828" text-anchor="middle">同种连通静止流体：p₂ = p₃</text>
+
+  <!-- Key points -->
+  <circle cx="192" cy="208" r="3.5" fill="#1e293b"/>
+  <text x="212" y="212" font-size="11.5" font-weight="700" fill="#1e293b">(1)</text>
+  <circle cx="192" cy="278" r="3.5" fill="#c62828"/>
+  <text x="160" y="282" font-size="11.5" font-weight="700" fill="#c62828">(2)</text>
+  <circle cx="322" cy="278" r="3.5" fill="#c62828"/>
+  <text x="352" y="282" font-size="11.5" font-weight="700" fill="#c62828">(3)</text>
+  <circle cx="322" cy="176" r="3.5" fill="#1e293b"/>
+  <text x="296" y="180" font-size="11.5" font-weight="700" fill="#1e293b">(4)</text>
+  <circle cx="322" cy="118" r="3.5" fill="#1e293b"/>
+  <text x="296" y="122" font-size="11.5" font-weight="700" fill="#1e293b">(5)</text>
+
+  <!-- Step arrows (+h1 down, -h2 up, -h3 up) -->
+  <line x1="160" y1="208" x2="160" y2="272" stroke="#1a7f37" stroke-width="2" marker-end="url(#ar-g)"/>
+  <text x="150" y="246" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="end">+γ₁h₁</text>
+
+  <line x1="364" y1="274" x2="364" y2="180" stroke="#c62828" stroke-width="2" marker-end="url(#ar-r)"/>
+  <text x="374" y="232" font-size="11.5" font-weight="700" fill="#c62828">-γ₂h₂</text>
+
+  <line x1="364" y1="172" x2="364" y2="122" stroke="#c62828" stroke-width="2" marker-end="url(#ar-r)"/>
+  <text x="374" y="152" font-size="11.5" font-weight="700" fill="#c62828">-γ₃h₃</text>
+
+  <text x="257" y="310" font-size="11.5" font-weight="600" fill="#991b1b" text-anchor="middle">测压液 γ₂</text>
+
+  <!-- Equation box -->
+  <rect x="48" y="346" width="444" height="34" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="270" y="368" font-size="13" font-weight="700" fill="#1d5fa7" text-anchor="middle">p_A + γ₁h₁ - γ₂h₂ - γ₃h₃ = p_B  ⇒  p_A - p_B = γ₂h₂ + γ₃h₃ - γ₁h₁</text>
+
+  <!-- ==================== RIGHT PANEL: Inclined Manometer & Rules ==================== -->
+  <rect x="530" y="52" width="362" height="338" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="711" y="78" font-size="14.5" font-weight="700" fill="#1e293b" text-anchor="middle">2. 倾斜测压计 (Inclined Manometer)</text>
+
+  <!-- Inclined tube drawing -->
+  <!-- Horizontal reference line -->
+  <line x1="572" y1="210" x2="846" y2="210" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Inclined tube -->
+  <polygon points="572,210 822,130 828,144 578,224" fill="#fca5a5" stroke="#334155" stroke-width="1.8"/>
+  <!-- Vertical height h = L sin(alpha) -->
+  <line x1="825" y1="138" x2="825" y2="210" stroke="#c62828" stroke-width="2" marker-start="url(#ar-r)" marker-end="url(#ar-r)"/>
+  <text x="836" y="178" font-size="12" font-weight="700" fill="#c62828">Δz</text>
+  <text x="836" y="194" font-size="11" fill="#c62828">L sinα</text>
+
+  <!-- Angle alpha arc -->
+  <path d="M 642 210 A 70 70 0 0 0 638 189" fill="none" stroke="#1d5fa7" stroke-width="1.8"/>
+  <text x="656" y="202" font-size="12.5" font-weight="700" fill="#1d5fa7">α ≪ 1</text>
+
+  <!-- Length L bracket -->
+  <line x1="574" y1="194" x2="816" y2="116" stroke="#1a7f37" stroke-width="1.8" marker-start="url(#ar-g)" marker-end="url(#ar-g)"/>
+  <text x="690" y="138" font-size="12.5" font-weight="700" fill="#1a7f37" text-anchor="middle">读数长度 L ≫ Δz (放大刻度！)</text>
+
+  <text x="711" y="236" font-size="12" fill="#475569" text-anchor="middle">专门测量微小压差：角度 α 越小，灵敏度越高</text>
+
+  <!-- 3 Iron Rules Card -->
+  <rect x="548" y="252" width="326" height="126" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="711" y="274" font-size="13.5" font-weight="700" fill="#1e293b" text-anchor="middle">测压计 3 条实战铁律 (必记！)</text>
+  <text x="562" y="298" font-size="12" fill="#1a7f37" font-weight="600">1. 只认垂直高度差：</text>
+  <text x="684" y="298" font-size="11.5" fill="#334155">管子再弯再斜，只看 Δz</text>
+  <text x="562" y="322" font-size="12" fill="#c62828" font-weight="600">2. 气体柱通常可忽略：</text>
+  <text x="684" y="322" font-size="11.5" fill="#334155">γ_gas ≪ γ_liquid</text>
+  <text x="562" y="346" font-size="12" fill="#1d5fa7" font-weight="600">3. 水平跳点前提：</text>
+  <text x="668" y="346" font-size="11.5" fill="#334155">必须是同种、连通的静止流体</text>
+  <text x="562" y="368" font-size="11" fill="#64748b">（实用注意：管径够粗防毛细、控温防密度变、液面分界清晰）</text>
+</svg>

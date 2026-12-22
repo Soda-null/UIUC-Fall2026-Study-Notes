@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="410" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="arrow-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="arrow-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel Title -->
+  <text x="40" y="34" font-size="16" font-weight="600" fill="#1e293b">1. 速度剖面对比：层流 vs 湍流</text>
+
+  <!-- Pipe walls (left) -->
+  <line x1="50" y1="75" x2="430" y2="75" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="50" y1="275" x2="430" y2="275" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="40" y1="175" x2="440" y2="175" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="7,5"/>
+
+  <!-- Viscous sublayer thin highlight near top wall -->
+  <rect x="50" y="75" width="380" height="12" fill="#fee2e2" opacity="0.85"/>
+  <rect x="50" y="87" width="380" height="18" fill="#fef3c7" opacity="0.55"/>
+
+  <!-- Baseline for velocity profiles -->
+  <line x1="95" y1="75" x2="95" y2="275" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Laminar parabolic profile (blue) -->
+  <path d="M 95 75 Q 355 175 95 275" fill="#dbeafe" fill-opacity="0.35" stroke="#1d5fa7" stroke-width="2.5"/>
+  <line x1="95" y1="175" x2="221" y2="175" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#arrow-b)"/>
+  <line x1="95" y1="125" x2="188" y2="125" stroke="#1d5fa7" stroke-width="1.5" marker-end="url(#arrow-b)"/>
+  <line x1="95" y1="225" x2="188" y2="225" stroke="#1d5fa7" stroke-width="1.5" marker-end="url(#arrow-b)"/>
+
+  <!-- Turbulent blunted profile (red) -->
+  <path d="M 95 75 C 125 84, 175 88, 185 115 C 194 145, 194 205, 185 235 C 175 262, 125 266, 95 275" fill="none" stroke="#c62828" stroke-width="2.6" stroke-dasharray="7,4"/>
+
+  <!-- Labels Left -->
+  <text x="235" y="169" font-size="13" font-weight="600" fill="#1d5fa7">层流 Laminar (抛物线)</text>
+  <text x="235" y="187" font-size="12" fill="#1d5fa7">uₘₐₓ = 2V，1D 有解析解</text>
+
+  <text x="200" y="242" font-size="13" font-weight="600" fill="#c62828">湍流 Turbulent (钝头平均剖面)</text>
+  <text x="200" y="259" font-size="12" fill="#c62828">uₘₐₓ ≈ 1.2V，近壁梯度极陡 → τw 更大</text>
+
+  <!-- Near-wall layer callouts (kept strictly inside left panel x < 455) -->
+  <text x="235" y="67" font-size="11.5" font-weight="600" fill="#c62828">↓ 粘性底层 (viscous sublayer, τ_lam 主导)</text>
+  <text x="235" y="100" font-size="11.5" fill="#b45309">↑ 重叠层 (overlap layer)</text>
+  <text x="235" y="120" font-size="11.5" fill="#475569">• 外层 (outer layer, τ_turb 主导)</text>
+
+  <!-- Summary box left bottom -->
+  <rect x="45" y="305" width="385" height="78" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="62" y="329" font-size="13" font-weight="600" fill="#1e293b">为什么湍流没有解析解？</text>
+  <text x="62" y="350" font-size="12" fill="#475569">• 层流：1D 流动 ⇒ (u·∇)u = 0 ⇒ 线性 ODE（Poiseuille）</text>
+  <text x="62" y="370" font-size="12" fill="#475569">• 湍流：3D 涡团脉动 ⇒ (u·∇)u ≠ 0 ⇒ 只能靠实验 / CFD</text>
+
+  <!-- Divider -->
+  <line x1="470" y1="20" x2="470" y2="390" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Right Panel Title -->
+  <text x="500" y="34" font-size="16" font-weight="600" fill="#1e293b">2. 管内总剪应力分布 τ(r) — 恒为线性！</text>
+
+  <!-- Pipe walls (right) -->
+  <line x1="510" y1="150" x2="875" y2="150" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="510" y1="310" x2="875" y2="310" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="500" y1="230" x2="885" y2="230" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="7,5"/>
+
+  <!-- Shear stress linear triangle -->
+  <line x1="575" y1="150" x2="575" y2="310" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Upper half triangle -->
+  <polygon points="575,230 745,150 575,150" fill="#dcfce7" fill-opacity="0.65"/>
+  <!-- Lower half triangle -->
+  <polygon points="575,230 745,310 575,310" fill="#dcfce7" fill-opacity="0.65"/>
+
+  <!-- Linear total tau lines -->
+  <line x1="575" y1="230" x2="745" y2="150" stroke="#1a7f37" stroke-width="2.8"/>
+  <line x1="575" y1="230" x2="745" y2="310" stroke="#1a7f37" stroke-width="2.8"/>
+
+  <!-- Turbulent decomposition curve inside upper half (tau_lam vs tau_turb) -->
+  <path d="M 575 230 Q 582 168 745 150" fill="none" stroke="#1d5fa7" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <!-- Arrows showing tau_lam and tau_turb at a radius -->
+  <line x1="575" y1="175" x2="600" y2="175" stroke="#1d5fa7" stroke-width="1.8" marker-end="url(#arrow-b)"/>
+  <line x1="605" y1="175" x2="689" y2="175" stroke="#1a7f37" stroke-width="1.8" marker-end="url(#arrow-g)"/>
+
+  <!-- Labels Right -->
+  <text x="538" y="235" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">τ = 0</text>
+  <text x="538" y="251" font-size="11.5" fill="#64748b" text-anchor="middle">(r = 0)</text>
+
+  <text x="752" y="142" font-size="13.5" font-weight="600" fill="#1a7f37">τw = ½ (Δp/ℓ) R</text>
+  <text x="645" y="168" font-size="11.5" font-weight="600" fill="#1a7f37" text-anchor="middle">τ_turb</text>
+  <text x="588" y="143" font-size="11.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">τ_lam</text>
+
+  <text x="762" y="220" font-size="14" font-weight="600" fill="#1a7f37">τ(r) = ½ (Δp/ℓ) r</text>
+  <text x="762" y="240" font-size="12" fill="#475569">总剪应力 τ = τ_lam + τ_turb</text>
+
+  <!-- Highlight Box -->
+  <rect x="505" y="330" width="375" height="54" rx="8" fill="#ecfdf5" stroke="#1a7f37" stroke-width="1.6"/>
+  <text x="692" y="352" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">★ 必考：层流 &amp; 湍流都严格成立！</text>
+  <text x="692" y="372" font-size="12" fill="#166534" text-anchor="middle">仅由动量平衡 Δp·πr² = τ·2πrℓ 推出，不依赖流态假设</text>
+</svg>

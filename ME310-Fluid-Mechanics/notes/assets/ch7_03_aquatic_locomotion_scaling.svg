@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="PingFang SC, Hiragino Sans GB, Helvetica Neue, Arial, sans-serif">
+  <rect width="920" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ar-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ar-r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+    <marker id="ar-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a7f37"/>
+    </marker>
+    <marker id="ar-s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="36" y="34" font-size="17" font-weight="700" fill="#1e293b">课件特色案例：水生生物游动标度律 (Gazzola et al., Nature Physics)</text>
+
+  <!-- Left Panel: Force Balance Derivation -->
+  <rect x="28" y="54" width="430" height="352" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="46" y="80" font-size="14" font-weight="700" fill="#1d5fa7">1. 标度分析核心：稳态游动 ⇒ 推力 (Thrust) ~ 阻力 (Drag)</text>
+
+  <!-- Fish schematic -->
+  <path d="M 85 130 Q 150 96 245 124 Q 290 138 332 114 L 325 148 Q 288 134 245 138 Q 150 164 85 130 Z" fill="#dbeafe" stroke="#1d5fa7" stroke-width="2"/>
+  <circle cx="110" cy="126" r="3" fill="#1e293b"/>
+  <!-- Thrust & Drag arrows -->
+  <line x1="215" y1="122" x2="145" y2="122" stroke="#1a7f37" stroke-width="2.4" marker-end="url(#ar-g)"/>
+  <text x="180" y="114" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">推力 Thrust</text>
+  <line x1="175" y1="142" x2="245" y2="142" stroke="#c62828" stroke-width="2.4" marker-end="url(#ar-r)"/>
+  <text x="210" y="159" font-size="11.5" font-weight="700" fill="#c62828" text-anchor="middle">阻力 Drag</text>
+  <!-- Tail amplitude A & freq omega -->
+  <line x1="350" y1="108" x2="350" y2="152" stroke="#334155" stroke-width="1.5" marker-start="url(#ar-s)" marker-end="url(#ar-s)"/>
+  <text x="362" y="128" font-size="11.5" font-weight="600" fill="#334155">摆幅 A</text>
+  <text x="362" y="145" font-size="11.5" font-weight="600" fill="#334155">频率 ω = 2πf</text>
+  <text x="190" y="96" font-size="11.5" font-weight="600" fill="#1d5fa7" text-anchor="middle">体长 L，前进速度 U</text>
+
+  <!-- Force Scaling Boxes -->
+  <rect x="46" y="176" width="394" height="58" rx="7" fill="#dcfce7" stroke="#1a7f37" stroke-width="1.3"/>
+  <text x="60" y="197" font-size="12.5" font-weight="700" fill="#1a7f37">• 推力 Thrust ~ (水团质量 ρL²) · (加速度 Aω²) · (倾角 A/L)</text>
+  <text x="243" y="220" font-size="13.5" font-weight="700" fill="#1e293b" text-anchor="middle">Thrust ~ ρ ω² A² L</text>
+
+  <rect x="46" y="246" width="394" height="70" rx="7" fill="#ffffff" stroke="#1d5fa7" stroke-width="1.3"/>
+  <text x="60" y="268" font-size="12.5" font-weight="700" fill="#1d5fa7">• 层流区 (Re &lt; 10³–10⁴)：摩擦阻力主导 (Blasius δ ~ L·Re⁻¹/²)</text>
+  <text x="60" y="288" font-size="12" fill="#334155">Drag ~ μUL/δ ~ ρ(νL)¹/²U³/²  ⇒  推力 = 摩擦阻力：</text>
+  <text x="243" y="308" font-size="13.5" font-weight="700" fill="#1d5fa7" text-anchor="middle">Re ~ Sw^(4/3)     [ Sw = ωAL / ν (游动数) ]</text>
+
+  <rect x="46" y="326" width="394" height="66" rx="7" fill="#fee2e2" stroke="#c62828" stroke-width="1.3"/>
+  <text x="60" y="348" font-size="12.5" font-weight="700" fill="#c62828">• 湍流区 (Re &gt; 10³–10⁴)：压差阻力主导 (Drag ~ ρU²L)</text>
+  <text x="60" y="368" font-size="12" fill="#334155">推力 = 压差阻力 (ρω²A²L ~ ρU²L)  ⇒  两边消去 ρ, L：</text>
+  <text x="243" y="386" font-size="13.5" font-weight="700" fill="#c62828" text-anchor="middle">Re ~ Sw     (对应 St = fA/U ≈ 0.3 为常数!)</text>
+
+  <!-- Right Panel: Log-Log Master Curve (Re vs Sw) -->
+  <rect x="476" y="54" width="416" height="352" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="494" y="80" font-size="14" font-weight="700" fill="#1a7f37">2. 一条主曲线统一 8 个数量级 (蝌蚪 → 蓝鲸!)</text>
+
+  <!-- Axes -->
+  <rect x="530" y="102" width="336" height="232" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <!-- Shaded laminar zone -->
+  <rect x="530" y="226" width="126" height="108" fill="#dbeafe" opacity="0.55"/>
+  <!-- Shaded turbulent zone -->
+  <rect x="656" y="102" width="210" height="124" fill="#fee2e2" opacity="0.4"/>
+  <!-- Axis lines -->
+  <line x1="530" y1="334" x2="530" y2="96" stroke="#334155" stroke-width="2" marker-end="url(#ar-s)"/>
+  <line x1="530" y1="334" x2="872" y2="334" stroke="#334155" stroke-width="2" marker-end="url(#ar-s)"/>
+  <text x="512" y="114" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Re</text>
+  <text x="508" y="130" font-size="10.5" fill="#64748b" text-anchor="middle">(输出)</text>
+  <text x="866" y="356" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Sw (输入)</text>
+
+  <!-- Zone divider -->
+  <line x1="656" y1="102" x2="656" y2="334" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="530" y1="226" x2="866" y2="226" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+
+  <!-- Master curve: slope 4/3 in laminar, slope 1 in turbulent -->
+  <line x1="564" y1="330" x2="656" y2="226" stroke="#1d5fa7" stroke-width="3.2"/>
+  <line x1="656" y1="226" x2="848" y2="114" stroke="#c62828" stroke-width="3.2"/>
+
+  <!-- Data cluster dots along the curve -->
+  <circle cx="585" cy="306" r="4" fill="#1d5fa7"/>
+  <circle cx="608" cy="280" r="4" fill="#1d5fa7"/>
+  <circle cx="632" cy="253" r="4" fill="#1d5fa7"/>
+  <circle cx="692" cy="205" r="4.5" fill="#c62828"/>
+  <circle cx="735" cy="180" r="4.5" fill="#c62828"/>
+  <circle cx="778" cy="155" r="4.5" fill="#c62828"/>
+  <circle cx="822" cy="129" r="5" fill="#c62828"/>
+
+  <!-- Annotations on plot -->
+  <text x="588" y="250" font-size="11.5" font-weight="700" fill="#1d5fa7">斜率 4/3</text>
+  <text x="588" y="324" font-size="11" fill="#475569">幼鱼/蝌蚪</text>
+  <text x="742" y="130" font-size="12" font-weight="700" fill="#c62828">斜率 1 (Re ~ Sw)</text>
+  <text x="780" y="182" font-size="11" fill="#475569">鱼类 → 企鹅 → 鲸鱼</text>
+
+  <!-- Unattainable vs Bad Job stamps -->
+  <text x="594" y="148" font-size="11.5" font-weight="700" fill="#1d5fa7" opacity="0.8">物理不可达 (Unattainable)</text>
+  <text x="760" y="286" font-size="11.5" font-weight="700" fill="#c62828" opacity="0.8" text-anchor="middle">低效区 (Bad job)</text>
+
+  <!-- Bottom takeaway -->
+  <text x="684" y="380" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">为什么 Sw 比 St 更好？</text>
+  <text x="684" y="397" font-size="11" fill="#475569" text-anchor="middle">Sw 把“输入 (ω,A)”和“输出 (U)”分开，且显式包含环境粘性 ν！</text>
+</svg>
